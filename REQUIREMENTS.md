@@ -33,7 +33,17 @@ Primary goals:
 
 See [Product Decisions](PRODUCT_DECISIONS.md) for details.
 
-## 3. Home screen
+## 3. Primary navigation
+
+Confirmed bottom navigation: **Home | Search | Library | Downloads**.
+
+- Home is the hybrid discovery and personal-music landing screen.
+- Search is a dedicated destination.
+- Library contains the user's music organization and an entry point to Settings.
+- Downloads has a dedicated destination for the download queue and download management.
+- Settings is accessed from within Library, not as a bottom-navigation item.
+
+## 4. Home screen
 
 Confirmed direction: Hybrid.
 
