@@ -241,3 +241,14 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Clearly mark online-only tracks, unavailable content, stale metadata, and items whose provider requires a connection or periodic validation.
 - Do not imply that YouTube or other online-only streams can be played offline unless the provider's official service explicitly permits it.
 - Avoid destructive cache cleanup: cached metadata/artwork may be evicted according to user settings, but never silently delete completed audio downloads or imported music.
+
+
+### D-035 — Audio customization and effects
+**Decision:** Option C — simple sound controls by default, with an optional advanced sound studio.
+- Provide a straightforward equalizer experience with useful presets and easy bass/treble or supported adjustment controls.
+- Offer an advanced studio with multi-band EQ, preamp, custom profiles, and additional effects (such as bass boost, reverb, virtualizer, or limiter) only when the Android device, audio session, and playback engine support them.
+- Keep effects capability-aware and source-aware; never imply that effects apply globally to every provider or playback path.
+- Provide a neutral/off option, safe gain handling, clipping protection where feasible, and reset-to-default controls.
+- Allow users to save and switch profiles where supported.
+- Respect device/vendor audio processing, avoid stacking conflicting effects, and explain when a requested effect is unavailable or controlled by the system.
+- Do not process protected streams outside their permitted playback path.
