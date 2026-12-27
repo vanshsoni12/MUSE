@@ -85,6 +85,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             songs = withContext(Dispatchers.IO) {
                 runCatching { loadSongs(getApplication()) }.getOrDefault(emptyList())
             }
+            store.migrateSongKeys(songs)
+            revision++
             loading = false
             loaded = true
             restoreQueue()
@@ -120,8 +122,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     fun songFor(item: MediaItem?) = songs.firstOrNull { it.id.toString() == item?.mediaId }
     fun byKeys(keys: List<String>): List<Song> {
-        val map = songs.associateBy { it.key }
-        return keys.mapNotNull { map[it] }
+        val byKey = songs.associateBy { it.key }
+        val byLegacy = songs.groupBy { it.legacyKey }
+        return keys.flatMap { key -> listOfNotNull(byKey[key]) + byLegacy[key].orEmpty() }
+            .distinctBy { it.key }
     }
 
     fun play(list: List<Song>, index: Int, shuffle: Boolean = false) {
@@ -194,6 +198,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             it.readBytes().decodeToString()
         }
         store.importBackup(text)
+        store.migrateSongKeys(songs)
         revision++
     }.isSuccess
 

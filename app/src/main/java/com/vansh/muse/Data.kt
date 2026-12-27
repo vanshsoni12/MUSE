@@ -8,7 +8,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 
-/** Identity that survives a MediaStore rescan or a reinstall. */
+/** Legacy metadata identity used to migrate existing favorites, playlists and history. */
 fun songKey(title: String, artist: String, album: String) = "$title|$artist|$album".lowercase()
 
 data class Song(
@@ -21,7 +21,9 @@ data class Song(
     val durationMs: Long,
     val dateAdded: Long,
 ) {
-    val key: String = songKey(title, artist, album)
+    val legacyKey: String = songKey(title, artist, album)
+    /** MediaStore IDs distinguish files even when their metadata is identical. */
+    val key: String = "media:$id"
     val uri: Uri get() = ContentUris.withAppendedId(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, id)
     val artworkUri: Uri
         get() = ContentUris.withAppendedId(Uri.parse("content://media/external/audio/albumart"), albumId)
@@ -72,6 +74,43 @@ class Store(context: Context) {
     private fun JSONArray.strings() = (0 until length()).map { getString(it) }
 
     fun favorites(): List<String> = JSONArray(prefs.getString("favorites", "[]")!!).strings()
+
+    /**
+     * Upgrade metadata-based keys to per-file MediaStore keys without dropping
+     * orphaned references. Ambiguous legacy keys expand to every matching file.
+     * Running this after scans and backup imports makes the migration idempotent.
+     */
+    fun migrateSongKeys(songs: List<Song>) {
+        val byLegacy = songs.groupBy { it.legacyKey }
+        fun migrated(key: String): List<String> =
+            if (key.startsWith("media:")) listOf(key)
+            else byLegacy[key]?.map { it.key } ?: listOf(key)
+
+        val oldFavorites = favorites()
+        val newFavorites = oldFavorites.flatMap(::migrated).distinct()
+        if (newFavorites != oldFavorites) put("favorites", JSONArray(newFavorites))
+
+        val oldPlaylists = obj("playlists")
+        val newPlaylists = JSONObject()
+        oldPlaylists.keys().forEach { name ->
+            val oldKeys = oldPlaylists.getJSONArray(name).strings()
+            newPlaylists.put(name, JSONArray(oldKeys.flatMap(::migrated).distinct()))
+        }
+        if (newPlaylists.toString() != oldPlaylists.toString()) put("playlists", newPlaylists)
+
+        val oldStats = obj("stats")
+        val newStats = JSONObject()
+        val statKeys = oldStats.keys().asSequence().toList()
+        statKeys.filter { it.startsWith("media:") }.forEach {
+            newStats.put(it, oldStats.getJSONObject(it))
+        }
+        statKeys.filterNot { it.startsWith("media:") }.forEach { key ->
+            migrated(key).forEach { target ->
+                if (!newStats.has(target)) newStats.put(target, oldStats.getJSONObject(key))
+            }
+        }
+        if (newStats.toString() != oldStats.toString()) put("stats", newStats)
+    }
 
     fun toggleFavorite(key: String) {
         val list = favorites()

@@ -166,7 +166,7 @@ fun App(vm: MainViewModel) {
                     )
                     val words = query.trim().lowercase().split(" ").filter { it.isNotEmpty() }
                     val results = if (words.isEmpty()) emptyList()
-                    else sorted.filter { song -> words.all { it in song.key } }
+                    else sorted.filter { song -> words.all { it in song.legacyKey } }
                     LazyColumn(Modifier.fillMaxSize()) { songList(results) }
                 }
                 else -> {

@@ -129,7 +129,7 @@ class PlaybackService : MediaSessionService() {
                 counted = item.mediaId
                 errorsInRow = 0
                 val m = item.mediaMetadata
-                store.recordPlay(songKey("${m.title}", "${m.artist}", "${m.albumTitle}"))
+                store.recordPlay("media:${item.mediaId}")
             }
             save(p)
         }
@@ -144,11 +144,11 @@ class PlaybackService : MediaSessionService() {
     }
 
     private fun save(player: Player) {
-        if (player.mediaItemCount == 0) return
+        val hasItems = player.mediaItemCount > 0
         store.saveQueue(
             (0 until player.mediaItemCount).map { player.getMediaItemAt(it).mediaId },
-            player.currentMediaItemIndex,
-            player.currentPosition,
+            if (hasItems) player.currentMediaItemIndex.coerceAtLeast(0) else 0,
+            if (hasItems) player.currentPosition.coerceAtLeast(0L) else 0L,
             player.shuffleModeEnabled,
             player.repeatMode,
         )
