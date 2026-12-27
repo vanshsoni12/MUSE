@@ -193,3 +193,11 @@ The full Now Playing screen combines large artwork, dynamic colors inspired by t
 The benchmark includes playback polish (sleep timer, gapless, crossfade, normalization, smart shuffle), deeper discovery (daily/weekly mixes, new-release tracking, prompted playlists, optional AI DJ), advanced curation and social listening (collaborative playlists, Blend-style mixes, Jam-style sessions), artist/track knowledge (credits, SongDNA-style connections and song context), listening statistics/annual recap, and optional video/podcast/audiobook expansions. Features requiring a backend, licensed catalog, provider API, or supported receiver are later/conditional milestones—not assumed available in the first release. See [Spotify Feature Benchmark](SPOTIFY_FEATURE_BENCHMARK.md).
 
 **Boundaries:** No copying Spotify branding/assets, no unauthorized catalog access or DRM circumvention, no unofficial YouTube extraction or hidden playback, no fabricated metadata/lyrics/credits, and no external sharing of personal listening data without explicit opt-in. MUSE remains free for personal-use core functionality; third-party costs/limits may still apply.
+
+
+### D-030 — Audio visualizer
+**Decision:** Option C — Both.
+- Provide a basic waveform and spectrum-bar visualizer for lightweight everyday use.
+- Provide an optional advanced visualizer studio with animated particles, waves, circular visualizations, and customizable styles where technically supported.
+- Keep visualizer rendering optional and battery-conscious; respect Android reduced-motion/accessibility preferences and provide a static/disabled fallback.
+- Visualizer input depends on the active playback engine, source permissions, and device capabilities. Do not imply access to protected streams or unsupported provider audio.
