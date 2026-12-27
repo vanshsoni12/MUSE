@@ -167,3 +167,12 @@ The full Now Playing screen combines large artwork, dynamic colors inspired by t
 - Provide advanced search tools when needed: filters, search history, suggestions, typo tolerance, and filters by source, genre, duration, and other metadata when available.
 - Search across sources only where their APIs and terms permit; distinguish results by source and availability.
 - Do not imply that a search result is playable or downloadable unless the source actually supports that capability.
+
+
+### D-027 — Music recommendations
+**Decision:** Option C — Both.
+- Provide straightforward recommendations such as recently played, frequently played, and similar tracks/artists where metadata supports them.
+- Add optional personalized/AI-assisted discovery, such as listening-pattern insights, mood-aware discovery, artist exploration, and generated mixes where technically feasible.
+- Prefer on-device/local-first personalization using the user's library and listening history; do not send listening history to external services without clear user choice and disclosure.
+- Make inferred moods, genres, and recommendations explainable where practical, editable/ignorable, and clearly distinguishable from source-provided metadata.
+- Recommendations must not fabricate catalog availability, playback rights, or download permissions.
