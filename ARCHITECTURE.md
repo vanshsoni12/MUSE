@@ -107,3 +107,8 @@ The full Now Playing destination should compose prominent artwork, an artwork-de
 ## Lyrics integration
 
 Lyrics should be handled through a provider-capability boundary, separate from playback engines. A lyrics source may expose plain text, line-level timestamps, or finer-grained word timing, subject to its permissions and terms. The domain/presentation model should represent the available synchronization granularity explicitly so the UI can select plain lyrics, synchronized line-by-line display, or karaoke-style highlighting/auto-scroll only when supported. Do not infer timestamps, fabricate missing lyrics, or bypass provider restrictions. Keep provider attribution and availability state where required.
+
+
+## Queue capabilities
+
+Represent queue-management capabilities explicitly in the playback/source adapter contract. The shared queue presentation can offer a simple current/upcoming view across sources, while advanced mutations (reorder, remove, add, save as playlist) are enabled only when supported. Keep MUSE-managed local queue state distinct from provider-managed queues where their semantics differ; do not imply that a local queue edit changes a provider queue unless the integration confirms it.
