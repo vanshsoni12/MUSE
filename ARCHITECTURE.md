@@ -122,3 +122,8 @@ Keep personal playlist metadata and membership in the local data layer for offli
 ## Search architecture
 
 Use a unified search interface over source-specific search adapters. Each adapter declares supported query types, filters, pagination, quotas, and result capabilities. Normalize results for presentation while preserving source identity, attribution, and provider-specific identifiers. Search history and local-library indexing can remain on-device. Suggestions and typo tolerance may combine local indexing with provider-supported search, but must not imply availability or playback rights that a result does not have.
+
+
+## Recommendation and personalization architecture
+
+Keep basic recommendation inputs (local favorites, play history, recency, frequency, and available metadata) on-device by default. Design optional AI-assisted discovery behind a separable interface so it can use local heuristics/models where feasible and can be disabled independently. Any cloud-assisted processing that would transmit listening history or personal library information requires explicit user choice and clear disclosure. Store provenance for inferred mood/genre signals where practical, and ensure recommendation results retain source identity and actual availability/capability information.
