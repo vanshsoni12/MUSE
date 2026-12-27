@@ -274,3 +274,12 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Keep remote multi-device control and handoff conditional on a real supported receiver/session architecture; do not imply generic control of arbitrary devices.
 - Respect source playback restrictions, audio focus, route changes, connection loss, privacy, and device capabilities. Clearly indicate unsupported routes or controls.
 - Do not implement unauthorized receiver emulation, protected-stream interception, or playback-policy circumvention.
+
+### D-038 — Music discovery experience
+**Decision:** Option C — simple discovery by default, with advanced multi-source exploration.
+- Provide a fast, approachable default search/discovery experience centered on songs, artists, albums, and playlists.
+- Add advanced exploration across YouTube discovery, the user's local library, and other authorized music providers when their official interfaces and terms permit it.
+- Support useful filters and discovery surfaces such as source, genre, duration, artist, album, new releases, and related music only when reliable metadata and provider capabilities are available.
+- Preserve source identity, attribution, availability, and playback/download permissions on every result; a discovery result is not automatically playable or downloadable.
+- Keep recommendations and exploration explainable where practical, local-first where possible, and consistent with the user's privacy choices.
+- YouTube remains subject to official player/API rules; discovery does not authorize extraction, offline copying, or restriction bypass.
