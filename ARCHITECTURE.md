@@ -81,14 +81,13 @@ Avoid storing provider credentials in the database or repository.
 
 - Home: hybrid personalized discovery plus recently played, Continue Listening, and quick library/favorites/playlist access.
 - Search.
-- Library.
+- Library, including an entry point to Settings.
+- Downloads: dedicated queue and download-management destination.
 - Now Playing.
-- Download manager.
-- Settings and storage management.
 
-The Library experience should expose traditional sections and provide entry points for smart collections, folders, tags, smart playlists, and filters without overwhelming the primary browsing flow.
+The Library experience should expose traditional sections and provide entry points for smart collections, folders, tags, smart playlists, and filters without overwhelming the primary browsing flow. Settings and storage preferences are reached from within Library.
 
-Suggested bottom navigation: Home | Search | Library, with a persistent mini-player when appropriate.
+Confirmed bottom navigation: **Home | Search | Library | Downloads**. A persistent mini-player may appear when appropriate without becoming a navigation destination.
 
 ## Key architectural constraint
 
