@@ -35,7 +35,7 @@ These are candidate technologies, not implementation commitments.
 Compose screens, navigation, view models, player UI, download UI, and library UI.
 
 ### Domain
-Use cases for search, matching, playlist management, favorites, queue management, download orchestration, and storage policy.
+Use cases for search, matching, playlist management, favorites, queue management, download orchestration, storage policy, tags, folders, smart playlist rules, and library filtering.
 
 ### Data
 Repositories coordinating Room, DataStore, Android media/file access, and provider integrations.
@@ -64,7 +64,12 @@ Candidate Room entities:
 - Favorite.
 - PlaybackHistory.
 - Download: source, destination URI, status, progress, quality, size, and error.
-- UserTag / Folder / SmartPlaylist: only if advanced library organization is selected.
+- UserTag and TrackTag: user-defined labels and track associations.
+- Folder: user-created library organization, with a defined track/folder membership model.
+- SmartPlaylist: saved user-defined rules and sort/limit settings.
+- SmartCollection metadata or query definitions for recently/frequently played and mood/genre groupings.
+
+The exact schema and query strategy must be designed and tested before implementation. Inferred mood/genre labels should carry provenance and confidence where practical, and users should be able to edit or ignore them.
 
 Avoid storing provider credentials in the database or repository.
 
@@ -76,6 +81,8 @@ Avoid storing provider credentials in the database or repository.
 - Now Playing.
 - Download manager.
 - Settings and storage management.
+
+The Library experience should expose traditional sections and provide entry points for smart collections, folders, tags, smart playlists, and filters without overwhelming the primary browsing flow.
 
 Suggested bottom navigation: Home | Search | Library, with a persistent mini-player when appropriate.
 
