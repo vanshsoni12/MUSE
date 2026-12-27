@@ -182,3 +182,13 @@ Confirmed direction: Both (Option C).
 - Clearly handle unavailable lyrics.
 - Do not fabricate lyrics, scrape restricted sources, or bypass provider limitations.
 - Communicate availability and synchronization precision according to the actual provider data.
+
+
+### Queue experience
+
+Confirmed direction: Both (Option C).
+
+- Provide a simple queue view showing the current track and upcoming tracks.
+- Provide an expanded queue with reorder, remove, and add-track actions where supported.
+- Allow saving the current queue as a playlist where the active source and playlist model permit it.
+- Clearly communicate source restrictions and never show unsupported queue actions as available.
