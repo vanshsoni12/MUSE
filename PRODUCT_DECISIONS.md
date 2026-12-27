@@ -185,3 +185,11 @@ The full Now Playing screen combines large artwork, dynamic colors inspired by t
 - Expose only effects supported by the active playback path, Android version, device, and audio engine; do not imply global processing if the app cannot apply it to that source.
 - Avoid clipping and unsafe gain defaults; make processing state and limitations clear.
 - Preserve a neutral/off option and allow users to save and restore their own profiles.
+
+
+### D-029 — Spotify feature benchmark
+**Decision:** Use Spotify's publicly documented feature set as a product benchmark and add equivalent MUSE experiences to the planning backlog, subject to MUSE's personal-use/local-first goals, technical feasibility, source permissions, and privacy boundaries.
+
+The benchmark includes playback polish (sleep timer, gapless, crossfade, normalization, smart shuffle), deeper discovery (daily/weekly mixes, new-release tracking, prompted playlists, optional AI DJ), advanced curation and social listening (collaborative playlists, Blend-style mixes, Jam-style sessions), artist/track knowledge (credits, SongDNA-style connections and song context), listening statistics/annual recap, and optional video/podcast/audiobook expansions. Features requiring a backend, licensed catalog, provider API, or supported receiver are later/conditional milestones—not assumed available in the first release. See [Spotify Feature Benchmark](SPOTIFY_FEATURE_BENCHMARK.md).
+
+**Boundaries:** No copying Spotify branding/assets, no unauthorized catalog access or DRM circumvention, no unofficial YouTube extraction or hidden playback, no fabricated metadata/lyrics/credits, and no external sharing of personal listening data without explicit opt-in. MUSE remains free for personal-use core functionality; third-party costs/limits may still apply.
