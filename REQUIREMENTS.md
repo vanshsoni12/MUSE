@@ -307,3 +307,16 @@ Confirmed direction: Both (Option C).
 - Preview restore contents and conflicts; offer safe merge/replace behavior where possible.
 - Never silently overwrite newer user data or delete existing downloads/imported files during restore.
 - Make cloud sync opt-in and easy to disable; disclose provider privacy terms, quotas, and potential costs.
+
+
+### Offline experience
+
+Confirmed direction: Both (Option C).
+
+- Play local/imported audio and completed downloads that are available and authorized for offline playback.
+- Support offline browsing of cached library metadata, permitted artwork, playlists, favorites, folders, tags, and listening history.
+- Provide local/offline search over available cached data; clearly distinguish local results from online-only results.
+- Show clear offline/online availability states and identify stale metadata or content requiring provider validation.
+- Pause or queue downloads and cloud synchronization while offline; resume according to connectivity and user preferences.
+- Do not promise offline playback for YouTube or any provider content unless officially supported and permitted.
+- Cache eviction must never silently remove completed audio downloads or user-imported music.
