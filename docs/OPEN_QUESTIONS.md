@@ -76,3 +76,10 @@ Show an expandable mini-player bar above bottom navigation while playback is act
 **Status:** Resolved — Option C (Hybrid).
 
 Use large artwork, artwork-inspired dynamic colors, clean controls, and expandable Lyrics and Queue sections. Show lyrics only when available and permitted; reflect source-specific capabilities and preserve accessibility/readability. See D-022 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-013 — Lyrics presentation
+
+**Status:** Resolved — Option C (Both).
+
+Use synchronized line-by-line lyrics by default when permitted timestamps are available, with optional karaoke-style highlighting/auto-scrolling when the provider supplies sufficiently granular timing. Plain lyrics must not be presented as synchronized. Availability and precision depend on provider capabilities; no fabrication or restriction bypass. See D-023 in [Product Decisions](../PRODUCT_DECISIONS.md).
