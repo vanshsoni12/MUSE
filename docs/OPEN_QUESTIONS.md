@@ -62,3 +62,10 @@ MUSE is the project name for now. Final package identity, icon, and branding can
 **Status:** Resolved — Option C.
 
 Bottom navigation destinations: Home, Search, Library, and Downloads. Settings will be accessed from within Library rather than as a bottom-navigation destination. See D-020 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-011 — Mini-player behavior
+
+**Status:** Resolved — Option C.
+
+Show an expandable mini-player bar above bottom navigation while playback is active. Swiping up or tapping it opens the full Now Playing screen. Display and controls must reflect the active source's actual capabilities. See D-021 in [Product Decisions](../PRODUCT_DECISIONS.md).
