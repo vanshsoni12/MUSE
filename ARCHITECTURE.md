@@ -1,0 +1,84 @@
+# MUSE — Proposed Architecture
+
+**Status:** Proposal only. No code has been written and no technology choices are locked until implementation planning is approved.
+
+## Design principles
+
+- Android-native experience.
+- Local-first library and metadata.
+- Clear separation between discovery, provider playback, local playback, and downloads.
+- Provider-specific rules enforced at the integration boundary.
+- Testable components and explicit state transitions.
+- No unnecessary backend for a personal local library.
+
+## Proposed technology stack
+
+| Concern | Candidate |
+|---|---|
+| Language | Kotlin |
+| UI | Jetpack Compose + Material 3 |
+| App structure | MVVM with repository pattern |
+| Local database | Room / SQLite |
+| Preferences | DataStore |
+| Local and licensed audio | AndroidX Media3 / ExoPlayer |
+| YouTube discovery | YouTube Data API, subject to current API terms and quota |
+| YouTube playback | Official permitted YouTube player integration |
+| Images | Coil |
+| Dependency injection | Hilt |
+| Async/state | Kotlin Coroutines and Flow |
+
+These are candidate technologies, not implementation commitments.
+
+## Proposed layers
+
+### Presentation
+Compose screens, navigation, view models, player UI, download UI, and library UI.
+
+### Domain
+Use cases for search, matching, playlist management, favorites, queue management, download orchestration, and storage policy.
+
+### Data
+Repositories coordinating Room, DataStore, Android media/file access, and provider integrations.
+
+### Source integrations
+Each source adapter exposes only the capabilities it is permitted to provide:
+- Search/discovery.
+- Metadata and artwork.
+- Playback handoff or playback session.
+- Download/offline capability, only if explicitly supported.
+- Attribution and source status.
+
+### Playback
+A shared MUSE playback state and UI facade routes actions to the appropriate engine. It must not imply that every source supports every control.
+
+### Download manager
+A queue and state machine for permitted downloads, with retries, progress, duplicate checks, and storage policy enforcement.
+
+## Proposed local data model
+
+Candidate Room entities:
+- Track / MediaItem: metadata, source identifier, duration, artwork reference, version information.
+- Source: provider identifier and capability metadata.
+- Playlist.
+- PlaylistItem: ordered membership and source reference.
+- Favorite.
+- PlaybackHistory.
+- Download: source, destination URI, status, progress, quality, size, and error.
+- UserTag / Folder / SmartPlaylist: only if advanced library organization is selected.
+
+Avoid storing provider credentials in the database or repository.
+
+## Proposed screens
+
+- Home.
+- Search.
+- Library.
+- Now Playing.
+- Download manager.
+- Settings and storage management.
+
+Suggested bottom navigation: Home | Search | Library, with a persistent mini-player when appropriate.
+
+## Key architectural constraint
+
+Do not build a generic downloader that attempts to extract media from arbitrary URLs. Each source adapter must explicitly declare and enforce its allowed capabilities. YouTube audio extraction and restriction bypass are out of scope.
