@@ -162,3 +162,8 @@ Treat the local library as the primary offline data source. Keep normalized meta
 ## Audio effects architecture
 
 Implement audio customization behind a capability-aware abstraction associated with the active playback engine/audio session. Keep the basic equalizer and preset UI independent from specific vendor effects. The advanced studio may expose multi-band EQ, preamp, and supported platform effects, but must query or validate capabilities and report unsupported controls honestly. Avoid creating duplicate/conflicting effect chains when the device or vendor already applies processing. Include a neutral/off state, reset behavior, conservative gain handling, and clipping mitigation where feasible. Persist profiles as user preferences, while applying them only to compatible playback sessions. Keep protected provider playback within its permitted integration and do not inspect or reprocess protected streams.
+
+
+## Smart playback and listening statistics
+
+Model playback capabilities per active source/engine rather than assuming every control is universal. Implement sleep timer as an app-level playback policy with lifecycle-safe behavior. Gapless playback, crossfade, playback speed, loudness normalization, and smart shuffle should be enabled only on compatible playback paths; provider-controlled playback must retain provider restrictions. Listening statistics should derive from locally stored playback events with privacy-session markers so private sessions are excluded from normal history/statistics by default. Keep analytics local-first and require explicit opt-in for external processing or synchronization. Avoid collecting more playback data than needed and expose understandable statistics controls.
