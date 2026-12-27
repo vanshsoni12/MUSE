@@ -132,3 +132,8 @@ Keep basic recommendation inputs (local favorites, play history, recency, freque
 ## Audio effects architecture
 
 Keep audio processing behind a capability-aware audio-effects layer associated with the active playback engine/session. The layer should report which effects and parameters are supported by the current source, device, and Android version. Persist user presets and custom profiles locally, but do not assume an effect can be applied to every provider's playback path or system-wide. Validate gain staging, clipping behavior, audio-session lifecycle, and effect cleanup when playback changes or ends. Provide a reliable bypass/neutral state.
+
+
+## Audio visualizer architecture
+
+Treat visualization as an optional presentation feature backed by a capability-aware visualization-data interface. Native/local playback may expose suitable audio-session or analysis data where supported; provider integrations expose only what their official playback path permits. Keep visualization work off critical playback paths, throttle rendering to control battery use, and support basic waveform/spectrum presentation plus optional advanced visual modes. Provide disable, low-power/static fallback, and reduced-motion handling. Never attempt to extract or inspect protected provider streams.
