@@ -160,3 +160,10 @@ MUSE will support manual local backup/export and restore/import, plus optional s
 **Status:** Resolved — user selected C (Both).
 
 MUSE will support offline playback of eligible local/imported and completed downloaded audio, plus advanced offline library browsing using cached metadata and permitted artwork, playlists, favorites, folders, tags, history, and local search. Online-only content must be clearly identified as unavailable offline. Queued downloads and cloud sync wait for connectivity and resume according to user settings. Cache cleanup must not silently delete completed audio or imported files. YouTube and other provider restrictions remain in force. See D-034 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-025 — Audio customization and effects
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will provide simple equalizer presets and accessible adjustments, plus an optional advanced sound studio with multi-band EQ, preamp, custom profiles, and additional effects only where the device, audio session, and playback engine support them. Include neutral/off and reset controls, safe gain handling, and clear source/device capability messaging. Do not claim effects apply to every playback source. See D-035 in [Product Decisions](../PRODUCT_DECISIONS.md).
