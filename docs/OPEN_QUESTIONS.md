@@ -139,3 +139,10 @@ MUSE will provide a lightweight waveform/spectrum-bar visualizer by default and 
 **Status:** Resolved — user selected C (Both).
 
 MUSE will provide essential notifications and optional advanced notifications. Categories should be individually configurable, with quiet hours/scheduling where practical and a global disable option. Notifications must be useful, non-spammy, privacy-conscious, and respect Android notification permissions and source capabilities. See D-031 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-022 — Privacy and security
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will provide baseline privacy settings and optional advanced controls: app lock, biometric authentication with secure fallback, private listening mode, hidden playlists/collections, and appropriately designed encryption for sensitive local data. Private sessions must not affect normal history or personalization by default. Hidden items are not equivalent to encrypted storage. Use Android Keystore-backed key management where appropriate, minimize data collection, keep personal data local by default, and require clear opt-in before external sharing/processing of listening history. Security claims must reflect realistic device and threat limitations. See D-032 in [Product Decisions](../PRODUCT_DECISIONS.md).
