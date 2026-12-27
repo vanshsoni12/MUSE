@@ -1,0 +1,110 @@
+# MUSE — Product Requirements
+
+**Status:** Planning draft. Confirmed decisions are identified separately from proposals.
+
+## 1. Product goals
+
+MUSE should provide a convenient personal music experience on Android, combining music discovery, a durable local library, playlists, and permitted offline listening.
+
+Primary goals:
+- A consistent and polished music interface.
+- Discover music through supported sources.
+- Import and play local audio files.
+- Save music for offline use only when the source grants that capability.
+- Keep library data and user organization available offline.
+- Make storage use visible and predictable.
+
+## 2. Confirmed decisions
+
+| Area | Decision |
+|---|---|
+| Platform | Android |
+| Use | Personal |
+| Discovery source | YouTube |
+| Download behavior | Hybrid and permission-aware |
+| Player design | Unified interface; source-appropriate engines |
+| Background playback | Depends on source permissions and capabilities |
+| Audio quality | Adaptive |
+| Storage management | Advanced |
+
+See [Product Decisions](PRODUCT_DECISIONS.md) for details.
+
+## 3. Discovery and search
+
+Proposed capabilities:
+- Search YouTube for videos and music metadata through permitted official interfaces.
+- Display available metadata such as title, artist/channel, artwork, duration, and source.
+- Save YouTube references in MUSE playlists or bookmarks.
+- Search authorized alternative sources and the local library for equivalent tracks.
+- Match carefully by title, artist, album, duration, and version (original, remix, live, acoustic, etc.).
+- Ask the user when a match is uncertain; do not silently substitute a different version.
+
+YouTube discovery does not imply permission to download or extract audio.
+
+## 4. Local music library
+
+Proposed capabilities:
+- Import audio using Android-supported file access.
+- Support common formats such as MP3, FLAC, M4A/AAC, WAV, and other formats supported by the playback engine.
+- Browse tracks and available metadata.
+- Create and edit playlists.
+- Mark favorites.
+- Retain library organization and metadata locally.
+- Continue browsing imported music without an internet connection.
+
+## 5. Downloads
+
+MUSE should support offline downloads from sources that explicitly permit downloading and from user-selected local/imported files where copying is permitted.
+
+Expected download-manager capabilities:
+- Individual track and playlist queues where permitted.
+- Progress, pause/resume, retry, and clear failure states.
+- Quality selection where the source supports it.
+- File size, quality, source, and download status details.
+- Duplicate detection.
+- Download history.
+- Playlist-level outcome report: completed, already available, uncertain match, unavailable, or not permitted.
+- Storage limits and warnings.
+- Protection for completed downloads.
+
+MUSE must not provide an unauthorized YouTube audio-download workflow.
+
+## 6. Playback
+
+- One consistent Now Playing experience.
+- Track artwork and metadata where available.
+- Queue management.
+- Favorites.
+- Progress and supported shuffle/repeat controls.
+- Android media notification and system controls where supported.
+- Audio focus and interruption handling for native playback.
+- Playback behavior appropriate to the source's rules.
+
+## 7. Background and device integration
+
+For supported local or licensed audio:
+- Background playback service.
+- Lock-screen and notification controls.
+- Bluetooth and wired headset media controls.
+- Audio focus handling.
+- Recovery from ordinary interruptions.
+
+Streaming integrations must follow their own playback rules. YouTube playback must use the official permitted player experience; MUSE will not hide the player or bypass background restrictions.
+
+## 8. Accounts, privacy, and cost
+
+Current direction:
+- No mandatory MUSE account.
+- No MUSE subscription requirement.
+- No MUSE backend required for the personal local library in the initial design.
+- Keep personal library data on-device by default.
+- Any external API keys or provider credentials must be handled securely and must never be committed to this public repository.
+
+## 9. Reliability and safety
+
+- Never silently delete completed downloads, imported music, playlists, or favorites.
+- Ask before removing protected user content.
+- Do not mislabel audio quality or upsample and claim it is lossless.
+- Show unavailable or restricted content clearly.
+- Avoid unnecessary background network and battery use.
+- Keep source attribution and provenance visible where practical.
