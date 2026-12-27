@@ -283,3 +283,14 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Preserve source identity, attribution, availability, and playback/download permissions on every result; a discovery result is not automatically playable or downloadable.
 - Keep recommendations and exploration explainable where practical, local-first where possible, and consistent with the user's privacy choices.
 - YouTube remains subject to official player/API rules; discovery does not authorize extraction, offline copying, or restriction bypass.
+
+
+### D-039 — Personalization experience
+**Decision:** Option C — both basic personalization and optional advanced AI-assisted personalization.
+
+- Provide useful basic recommendations by default using favorites, recent/frequent listening, listening history, and available track/artist metadata.
+- Offer optional advanced personalization, including mood-aware discovery, smart/generated mixes, taste analysis, artist exploration, and natural-language music discovery where technically feasible.
+- Keep personalization local-first and on-device where practical; advanced AI features must be independently optional and disableable.
+- Do not transmit listening history or personal library information to external AI/cloud services without clear, informed user opt-in and disclosure.
+- Make inferred moods, tastes, and recommendations distinguishable from verified source metadata; provide correction/ignore controls where practical.
+- Recommendations must retain source identity and must not imply playback, catalog, or download availability that a provider does not grant.
