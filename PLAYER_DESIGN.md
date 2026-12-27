@@ -1,0 +1,45 @@
+# MUSE — Player Design
+
+**Status:** Product direction confirmed; detailed UI remains a proposal.
+
+## Confirmed direction
+
+MUSE will present one consistent player experience while using the correct playback mechanism for each source.
+
+- YouTube: official permitted player integration.
+- Local/imported audio: native Android audio playback.
+- Downloaded/licensed audio: native playback when the file and license permit it.
+- Other streaming providers: only their permitted playback integrations.
+
+## Shared player experience
+
+Where supported, the interface may include:
+- Artwork.
+- Track title and artist/source.
+- Playback progress.
+- Queue.
+- Favorites.
+- Shuffle and repeat.
+- Next/previous controls.
+- Clear source indication.
+
+The interface must reflect actual source capabilities. It must not show controls that imply unsupported behavior.
+
+## Background behavior
+
+- Local files and permitted downloaded/licensed tracks can use Android background media playback.
+- Notification and lock-screen controls should be provided for supported native playback.
+- Bluetooth and wired headset controls should be handled where supported.
+- Streaming providers determine whether their playback can continue in the background.
+- YouTube playback must remain within the official player's permitted behavior; no hidden audio-only playback or circumvention.
+
+## Android playback engineering proposal
+
+For native audio, evaluate AndroidX Media3, a media session, audio focus, notification integration, and lifecycle-safe playback service design.
+
+## Quality and reliability
+
+- Show source quality accurately when known.
+- Do not upsample and label it lossless.
+- Handle audio focus, calls, route changes, and interruptions.
+- Avoid unnecessary battery drain.
