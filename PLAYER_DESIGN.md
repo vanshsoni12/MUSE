@@ -93,3 +93,14 @@ The MUSE player backlog is extended with the following source-aware features:
 - Advanced track/artist context panels, credits, and SongDNA-style relationships only from reliable, permitted metadata sources.
 
 Automix/beat-matched transitions, provider streaming controls, and audio/video switching are source- and engine-dependent. Never show a control as available if the active playback path cannot honor it. See [Spotify Feature Benchmark](SPOTIFY_FEATURE_BENCHMARK.md).
+
+
+## Audio visualizer
+
+**Decision:** Option C — both basic and advanced visualization.
+
+- Provide a lightweight waveform and spectrum-bar visualizer for everyday playback.
+- Offer an optional advanced visualizer studio with animated particles, waves, circular visualizations, and customizable styles where technically supported.
+- Keep visualizer rendering optional, battery-conscious, and respectful of reduced-motion preferences.
+- Visualize only audio data that the active playback path and Android device make legitimately available. Do not imply that MUSE can inspect or process protected provider streams; YouTube and other provider playback remain subject to their official integration capabilities.
+- Provide a static/low-power fallback and allow the visualizer to be disabled.
