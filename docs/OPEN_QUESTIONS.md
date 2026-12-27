@@ -69,3 +69,10 @@ Bottom navigation destinations: Home, Search, Library, and Downloads. Settings w
 **Status:** Resolved — Option C.
 
 Show an expandable mini-player bar above bottom navigation while playback is active. Swiping up or tapping it opens the full Now Playing screen. Display and controls must reflect the active source's actual capabilities. See D-021 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-012 — Now Playing screen layout
+
+**Status:** Resolved — Option C (Hybrid).
+
+Use large artwork, artwork-inspired dynamic colors, clean controls, and expandable Lyrics and Queue sections. Show lyrics only when available and permitted; reflect source-specific capabilities and preserve accessibility/readability. See D-022 in [Product Decisions](../PRODUCT_DECISIONS.md).
