@@ -293,3 +293,17 @@ Confirmed direction: Both (Option C).
 - Provide user controls for history and privacy preferences.
 - Never hard-code secrets or encryption keys, and never commit credentials to the public repository.
 - Describe app-lock and encryption limitations accurately; do not claim protection against a compromised/rooted device or all forensic access.
+
+
+### Backup, restore, and synchronization
+
+Confirmed direction: Both (Option C).
+
+- Support user-initiated local backup/export and restore/import.
+- Offer optional scheduled cloud backup and synchronization when a supported provider/backend is available; cloud use must not be required for core personal use.
+- Let users select backup scope: playlists, library metadata, tags, folders, favorites, settings, listening history, and optionally eligible local audio files.
+- Clearly display destination, backup size, progress, last successful backup, and actionable errors.
+- Protect backups containing personal data with appropriate encryption and secure key handling.
+- Preview restore contents and conflicts; offer safe merge/replace behavior where possible.
+- Never silently overwrite newer user data or delete existing downloads/imported files during restore.
+- Make cloud sync opt-in and easy to disable; disclose provider privacy terms, quotas, and potential costs.
