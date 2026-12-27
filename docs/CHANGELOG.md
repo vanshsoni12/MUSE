@@ -58,4 +58,4 @@
 
 - Confirmed personalization Option C (Both): basic recommendations by default plus optional advanced AI-assisted personalization (mood-aware discovery, smart mixes, taste analysis, and natural-language music discovery) where feasible. Added local-first defaults, explicit opt-in for external processing of personal listening/library data, inferred-signal transparency, and source-availability safeguards to product decisions, open questions, requirements, architecture, and README. Planning only; no implementation started.
 
-- Approved and wrote v1 local-player code (not yet compiled or tested). Added V1_SCOPE.md and BUILD.md; resolved backup status contradiction and duplicate audio-effects section.
+- Approved and wrote v1 local-player code (builds in GitHub Actions; not yet device-tested). Added V1_SCOPE.md and BUILD.md; resolved backup status contradiction and duplicate audio-effects section.

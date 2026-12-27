@@ -1,6 +1,6 @@
 # MUSE — Project Status
 
-**Status:** v1 code written; not yet compiled or device-tested  
+**Status:** v1 builds successfully; not yet device-tested  
 **Implementation:** v1 only, see [V1 scope](V1_SCOPE.md)  
 **Last updated:** 2026-12-27
 
@@ -25,7 +25,7 @@ This repository is public. Do not add passwords, API keys, access tokens, privat
 
 ## Current phase
 
-Build the APK, run the checklist in [BUILD.md](BUILD.md), and fix what fails. Only [V1 scope](V1_SCOPE.md) is approved for code.
+Install the APK, run the checklist in [BUILD.md](BUILD.md), and fix what fails. Only [V1 scope](V1_SCOPE.md) is approved for code.
 
 ## Completed planning work
 
@@ -40,4 +40,4 @@ Build the APK, run the checklist in [BUILD.md](BUILD.md), and fix what fails. On
 
 ## Next item
 
-Get a successful build, then test on a phone.
+Test on a phone.

@@ -4,7 +4,7 @@
 
 MUSE is a planned Android app inspired by the convenience of modern music discovery and library apps. It aims to bring supported music sources, local audio, playlists, and offline-capable music into one consistent experience.
 
-> **Project status: v1 code written, not yet compiled or device-tested.** See [V1 scope](V1_SCOPE.md) and [build and test steps](BUILD.md).
+> **Project status: v1 builds successfully; not yet device-tested.** See [V1 scope](V1_SCOPE.md) and [build and test steps](BUILD.md).
 
 ## Product direction
 
