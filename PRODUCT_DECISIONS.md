@@ -67,12 +67,41 @@ Proposed settings: Adaptive (default), Storage Saver, Balanced, High Quality, an
 - Manual cleanup.
 - Never silently delete completed downloads, imported music, playlists, or favorites; ask first.
 
+### D-011 — Library organization
+**Decision:** Option C — Advanced.
+
+MUSE will include:
+- Traditional library sections: Songs, Albums, Artists, Playlists, and Favorites.
+- Automatic smart collections, including mood, genre, recently played, and frequently played where metadata and listening history make them available.
+- Custom folders.
+- User-defined tags.
+- Smart playlists with user-configurable rules.
+- Powerful filtering and sorting.
+
+Automatic mood/genre classification must be presented as inferred metadata when it is not supplied reliably by a source. Users should be able to correct or ignore classifications. Smart playlists should not silently remove or delete their underlying tracks.
+
 ## Still undecided
 
-### D-011 — Library organization
-**Status:** Open. No option has been selected.
+### D-012 — Minimum Android version
+**Status:** Not decided.
 
-Options are documented in [Open Questions](docs/OPEN_QUESTIONS.md).
+### D-013 — Visual direction
+**Status:** Not decided.
+
+### D-014 — Supported authorized download providers
+**Status:** Not decided.
+
+### D-015 — YouTube integration approach
+**Status:** Needs technical and policy verification before implementation.
+
+### D-016 — Storage defaults
+**Status:** Not decided.
+
+### D-017 — Backup and restore
+**Status:** Not decided.
+
+### D-018 — App name and branding
+**Status:** Working name. MUSE is the project name for now.
 
 ## Change control
 
