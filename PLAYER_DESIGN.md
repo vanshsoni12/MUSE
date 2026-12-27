@@ -78,3 +78,18 @@ The full Now Playing screen should combine large album artwork, a dynamic color 
 - Provide an expanded/advanced queue for supported actions: reorder upcoming tracks, remove tracks, add tracks, and save the current queue as a playlist.
 - Reflect the active source's actual queue-management capabilities; do not expose actions the source does not support.
 - Preserve clear feedback when a source restricts queue editing or playlist saving.
+
+
+## Spotify-benchmarked playback enhancements
+
+The MUSE player backlog is extended with the following source-aware features:
+- Sleep timer (stop after a duration or after the current track).
+- Gapless local playback for compatible files/decoders.
+- Configurable crossfade for compatible native playback.
+- Optional loudness normalization where trustworthy loudness metadata or supported analysis exists.
+- Smart shuffle as an optional mode alongside ordinary shuffle.
+- Queue persistence/restore for local playback.
+- Optional playback speed for spoken-word content and local files where supported.
+- Advanced track/artist context panels, credits, and SongDNA-style relationships only from reliable, permitted metadata sources.
+
+Automix/beat-matched transitions, provider streaming controls, and audio/video switching are source- and engine-dependent. Never show a control as available if the active playback path cannot honor it. See [Spotify Feature Benchmark](SPOTIFY_FEATURE_BENCHMARK.md).
