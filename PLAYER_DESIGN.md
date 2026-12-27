@@ -104,3 +104,8 @@ Automix/beat-matched transitions, provider streaming controls, and audio/video s
 - Keep visualizer rendering optional, battery-conscious, and respectful of reduced-motion preferences.
 - Visualize only audio data that the active playback path and Android device make legitimately available. Do not imply that MUSE can inspect or process protected provider streams; YouTube and other provider playback remain subject to their official integration capabilities.
 - Provide a static/low-power fallback and allow the visualizer to be disabled.
+
+
+## Audio customization
+
+The player offers a simple equalizer entry point with presets and supported basic adjustments. An optional advanced sound studio provides multi-band EQ, preamp, custom profiles, and additional effects only when supported by the active device, audio session, and playback engine. Show capability/availability clearly, provide neutral/off and reset controls, and avoid suggesting that effects work across every source. Use safe gain defaults and respect system/vendor audio processing.
