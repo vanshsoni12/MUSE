@@ -175,3 +175,12 @@ Keep Android audio routing and headset/media-button handling in the native playb
 ## Discovery and multi-source exploration architecture
 
 Implement discovery as a federated layer over independent source adapters and the local-library index. Each adapter declares supported entity types, query syntax, filters, pagination, quotas, metadata fields, attribution requirements, and result capabilities. Normalize results for a consistent MUSE interface while retaining provider IDs, source provenance, freshness, and explicit playback/offline/download eligibility. Search should degrade gracefully when a provider is unavailable or rate-limited, and local-library search should remain available offline. Advanced filters, related-content exploration, and new-release feeds must be driven only by reliable metadata and permitted provider endpoints. Keep personalization local-first where practical; external processing of personal listening/library data requires explicit opt-in. A YouTube discovery result remains a reference for the official player and must never be treated as permission to extract or download its audio.
+
+
+## Personalization and optional AI architecture
+
+Keep the baseline recommendation engine local-first, using user-approved favorites, recent/frequent playback events, listening history, and available metadata. Represent recommendation inputs and inferred signals with provenance so source-provided metadata is not confused with model-generated mood, taste, or similarity estimates. Provide controls to correct, ignore, clear, or disable inferred personalization where practical.
+
+Place advanced AI-assisted discovery behind a separable, optional service interface. Candidate capabilities include mood-aware discovery, smart/generated mixes, taste analysis, artist exploration, and natural-language music discovery. Prefer on-device models or local heuristics when feasible. Any cloud-assisted operation that sends listening history or personal library information must require explicit informed opt-in, disclose the data involved and purpose, and remain disableable without impairing core local library/playback features.
+
+Recommendation outputs must retain source provenance and be checked against current provider capabilities and availability. A recommendation is not evidence of catalog access, playback rights, or download permission. Keep private listening sessions excluded from ordinary recommendation inputs by default, consistent with the privacy model.
