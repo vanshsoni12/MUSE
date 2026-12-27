@@ -201,3 +201,11 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Provide an optional advanced visualizer studio with animated particles, waves, circular visualizations, and customizable styles where technically supported.
 - Keep visualizer rendering optional and battery-conscious; respect Android reduced-motion/accessibility preferences and provide a static/disabled fallback.
 - Visualizer input depends on the active playback engine, source permissions, and device capabilities. Do not imply access to protected streams or unsupported provider audio.
+
+
+### D-031 — Notifications
+**Decision:** Option C — Both essential and advanced notifications, with user control.
+- Essential notifications include permitted download progress/completion/failure and relevant app/service status.
+- Optional advanced notifications may include followed-artist release alerts, personalized discovery suggestions, listening reminders, and other useful library updates where data and permissions allow.
+- Provide per-category controls, quiet hours or notification scheduling where practical, and a global disable option.
+- Avoid spam, duplicate alerts, misleading availability claims, and unnecessary collection or transmission of listening data. Notifications must respect Android notification permission and channel behavior.
