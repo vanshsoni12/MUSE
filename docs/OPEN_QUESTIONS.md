@@ -83,3 +83,10 @@ Use large artwork, artwork-inspired dynamic colors, clean controls, and expandab
 **Status:** Resolved — Option C (Both).
 
 Use synchronized line-by-line lyrics by default when permitted timestamps are available, with optional karaoke-style highlighting/auto-scrolling when the provider supplies sufficiently granular timing. Plain lyrics must not be presented as synchronized. Availability and precision depend on provider capabilities; no fabrication or restriction bypass. See D-023 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-014 — Queue experience
+
+**Status:** Resolved — Option C (Both).
+
+Provide a simple default queue and an advanced expanded view with reorder, remove, add, and save-as-playlist actions where supported. The active source's queue capabilities and restrictions determine which controls are available. See D-024 in [Product Decisions](../PRODUCT_DECISIONS.md).
