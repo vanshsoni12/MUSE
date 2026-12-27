@@ -125,3 +125,10 @@ Provide simple controls/presets plus an advanced audio section with multi-band E
 **Status:** Feature families accepted into the planning backlog; detailed release ordering and technical feasibility remain to be validated.
 
 The benchmark is recorded in [Spotify Feature Benchmark](../SPOTIFY_FEATURE_BENCHMARK.md). Core candidates include sleep timer, gapless/crossfade for compatible local playback, normalization, smart shuffle, richer personalized discovery, artist follow/new-release alerts, prompted playlists, and listening insights. Backend-, catalog-, licensing-, or receiver-dependent items (AI DJ voice, Blend, Jam, social messaging, SongDNA data, music videos, podcasts/audiobooks, and remote device control) remain later/optional. No implementation has been authorized.
+
+
+## OQ-020 — Audio visualizer
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will provide a lightweight waveform/spectrum-bar visualizer by default and an optional advanced visualizer studio with customizable animated styles where supported. Rendering must be optional, battery-conscious, and respect reduced-motion preferences. Audio-data access is source/engine/device-dependent; no protected-stream inspection or unsupported provider behavior. See D-030 in [Product Decisions](../PRODUCT_DECISIONS.md).
