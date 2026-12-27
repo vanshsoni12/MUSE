@@ -333,3 +333,18 @@ Confirmed direction: Both (Option C).
 - Save and switch user profiles where supported.
 - Explain when an effect is unavailable, overridden by system/vendor processing, or unsupported by the current playback source.
 - Never claim universal/global processing and never process protected streams outside their permitted playback path.
+
+
+### Smart listening and playback features
+
+Confirmed direction: Both (Option C).
+
+- Provide a sleep timer with useful stop-after options.
+- Support gapless playback for compatible audio paths.
+- Offer crossfade, smart shuffle, and loudness normalization when supported by the active playback engine/source.
+- Offer playback-speed adjustment only where the source and playback path permit it.
+- Provide listening statistics such as listening time, top tracks/artists, and trends based on available history.
+- Respect provider-managed queue/playback restrictions and clearly identify unavailable features.
+- Keep statistics local by default and exclude private listening sessions from normal statistics by default.
+- Require clear opt-in before sharing listening history or using external services for statistical/personalization processing.
+- Preserve safe gain behavior and user control over optional playback processing.
