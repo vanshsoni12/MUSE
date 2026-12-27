@@ -17,9 +17,9 @@ The user wants the widest practical Android compatibility. Before implementation
 
 ## OQ-003 — Visual direction
 
-**Status:** Not decided.
+**Status:** Direction resolved; detailed design system pending.
 
-Define colors, typography, artwork treatment, density, and light/dark theme behavior.
+User wants a Spotify-inspired music-app experience, while keeping MUSE's own identity. MUSE is intended to be free for personal use, with no mandatory MUSE subscription or paid MUSE account. Third-party services, APIs, and licensed content may still have their own costs and restrictions. Detailed colors, typography, artwork treatment, density, and theme behavior remain to be designed. See D-013 in [Product Decisions](../PRODUCT_DECISIONS.md).
 
 ## OQ-004 — Supported authorized download providers
 
