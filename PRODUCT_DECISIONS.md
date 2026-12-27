@@ -124,3 +124,9 @@ Settings will be accessed from within the Library experience rather than occupyi
 ## Change control
 
 When a decision changes, update this document and the related requirement/architecture documents. Preserve the reason for a change when known.
+
+
+### D-021 — Mini-player behavior
+**Decision:** Option C — expandable mini-player bar.
+
+When audio is playing and the user navigates elsewhere in MUSE, show a compact persistent mini-player above the bottom navigation. It should expose essential at-a-glance track information and basic playback controls where the active source supports them. Swiping up (and an accessible tap interaction) opens the full Now Playing screen. The mini-player must respect source-specific playback capabilities and must not imply unsupported controls.
