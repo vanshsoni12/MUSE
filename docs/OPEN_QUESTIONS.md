@@ -11,9 +11,9 @@ MUSE will include traditional library sections, automatic smart collections, cus
 
 ## OQ-002 — Minimum Android version
 
-**Status:** Not decided.
+**Status:** Direction resolved; exact technical floor pending validation.
 
-Choose the oldest Android version MUSE should support after reviewing target devices and library requirements.
+The user wants the widest practical Android compatibility. Before implementation, validate the oldest feasible Android version against required APIs, dependencies, media capabilities, and security support. Use version-aware fallbacks where practical; do not claim support for literally every Android release or device. See D-012 in [Product Decisions](../PRODUCT_DECISIONS.md).
 
 ## OQ-003 — Visual direction
 
