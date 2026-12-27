@@ -256,3 +256,14 @@ MUSE will use the [Spotify Feature Benchmark](SPOTIFY_FEATURE_BENCHMARK.md) as a
 - **Device integration:** supported Android audio routes and casting; remote multi-device control only if a real, secure, supported receiver/session architecture is available.
 
 These are product targets with staged priorities, not a promise that every Spotify feature can be reproduced or that every source supports every control. Backend-, licensing-, catalog-, or provider-dependent capabilities are later/optional. Local-first privacy, accurate source attribution, no DRM/YouTube extraction bypass, and no mandatory MUSE subscription remain requirements. See D-029.
+
+
+### Audio visualizer
+
+Confirmed direction: Both (Option C).
+
+- Provide a lightweight waveform and spectrum-bar visualizer.
+- Offer an optional advanced visualizer studio with animated particles, waves, circular visualizations, and customizable styles where supported.
+- Make visualizer rendering optional, battery-conscious, and disableable.
+- Respect reduced-motion and accessibility preferences; provide a static or low-power fallback.
+- Use only audio/visualization data exposed by the active playback path and permitted by its source. Do not inspect protected streams or claim unsupported provider compatibility.
