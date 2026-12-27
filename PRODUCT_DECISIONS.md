@@ -144,3 +144,10 @@ The full Now Playing screen combines large artwork, dynamic colors inspired by t
 - Optional karaoke-style highlighting and auto-scrolling are available when the provider supplies sufficiently granular timing and permits the presentation.
 - Plain lyrics remain plain when timestamps are unavailable.
 - Never fabricate lyrics or bypass source restrictions; availability and synchronization precision depend on the provider.
+
+
+### D-024 — Queue experience
+**Decision:** Option C — Both.
+- The default queue is simple and easy to scan, showing the current and upcoming tracks.
+- An advanced/expanded queue provides reorder, remove, add, and save-as-playlist actions where supported.
+- Queue controls and playlist actions must reflect the active source's capabilities and restrictions.
