@@ -1,7 +1,7 @@
 # MUSE — Project Status
 
-**Status:** Requirements and product planning  
-**Implementation:** Not started  
+**Status:** v1 code written; not yet compiled or device-tested  
+**Implementation:** v1 only, see [V1 scope](V1_SCOPE.md)  
 **Last updated:** 2026-12-27
 
 ## Confirmed project scope
@@ -25,7 +25,7 @@ This repository is public. Do not add passwords, API keys, access tokens, privat
 
 ## Current phase
 
-Planning only. The user has explicitly asked to discuss requirements before coding. Do not create application source code, configure a development environment, install dependencies, or modify a phone unless implementation is explicitly authorized.
+Build the APK, run the checklist in [BUILD.md](BUILD.md), and fix what fails. Only [V1 scope](V1_SCOPE.md) is approved for code.
 
 ## Completed planning work
 
@@ -38,11 +38,6 @@ Planning only. The user has explicitly asked to discuss requirements before codi
 - Selected advanced storage-management goals.
 - Created this public GitHub repository as the project notebook.
 
-## Next planning item
+## Next item
 
-Decide the library organization model:
-- Traditional library sections only.
-- Traditional sections plus automatic smart collections.
-- Advanced organization with smart collections, custom folders, tags, smart playlists, and filtering.
-
-See [Open Questions](docs/OPEN_QUESTIONS.md).
+Get a successful build, then test on a phone.

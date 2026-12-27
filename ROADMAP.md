@@ -57,3 +57,7 @@
 ## Gate
 
 No phase should begin merely because it appears in this roadmap. The user must explicitly say to start implementation.
+
+## Current approval
+
+[V1 scope](V1_SCOPE.md) is approved. Lyrics, visualizer, tags, smart playlists and cloud backup are not yet scheduled.

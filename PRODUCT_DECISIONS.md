@@ -80,7 +80,7 @@ MUSE will include:
 
 Automatic mood/genre classification must be presented as inferred metadata when it is not supplied reliably by a source. Users should be able to correct or ignore classifications. Smart playlists should not silently remove or delete their underlying tracks.
 
-## Still undecided
+## Further decisions and open items
 
 ### D-012 — Android compatibility
 **Decision:** MUSE should support the widest practical range of Android versions and devices, rather than choosing a narrow modern-only baseline.
@@ -111,7 +111,7 @@ The Home should include recently played, Continue Listening, personalized recomm
 **Status:** Not decided.
 
 ### D-018 — Backup and restore
-**Status:** Not decided.
+**Status:** Superseded by D-033.
 
 ### D-019 — App name and branding
 **Status:** Working name. MUSE is the project name for now.
@@ -244,6 +244,7 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 
 
 ### D-035 — Audio customization and effects
+**Extends:** D-028.
 **Decision:** Option C — simple sound controls by default, with an optional advanced sound studio.
 - Provide a straightforward equalizer experience with useful presets and easy bass/treble or supported adjustment controls.
 - Offer an advanced studio with multi-band EQ, preamp, custom profiles, and additional effects (such as bass boost, reverb, virtualizer, or limiter) only when the Android device, audio session, and playback engine support them.
@@ -294,3 +295,7 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Do not transmit listening history or personal library information to external AI/cloud services without clear, informed user opt-in and disclosure.
 - Make inferred moods, tastes, and recommendations distinguishable from verified source metadata; provide correction/ignore controls where practical.
 - Recommendations must retain source identity and must not imply playback, catalog, or download availability that a provider does not grant.
+
+
+### D-040 — V1 scope and implementation approval
+**Decision:** Build the local-file player described in [V1 scope](V1_SCOPE.md). Other features wait until v1 is stable.

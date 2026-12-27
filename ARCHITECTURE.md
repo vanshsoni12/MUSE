@@ -159,11 +159,6 @@ Separate backup serialization from storage destinations. Define a versioned back
 Treat the local library as the primary offline data source. Keep normalized metadata, playlist/favorite/tag/folder relationships, and user settings locally available through the repository layer; cache artwork only where permitted. Search should combine local indexed results with online provider results when connected, and clearly label result availability/source. Model availability separately from metadata so a cached track reference is not mistaken for an offline audio file. Playback eligibility must be derived from the local file/download state and provider permissions. Queue network-dependent download and sync operations while offline and resume them under user-configurable conditions. Cache eviction policies must distinguish regenerable metadata/artwork from completed audio and imported files, which are protected from silent deletion. Provider-specific validation and online-only limitations must remain explicit.
 
 
-## Audio effects architecture
-
-Implement audio customization behind a capability-aware abstraction associated with the active playback engine/audio session. Keep the basic equalizer and preset UI independent from specific vendor effects. The advanced studio may expose multi-band EQ, preamp, and supported platform effects, but must query or validate capabilities and report unsupported controls honestly. Avoid creating duplicate/conflicting effect chains when the device or vendor already applies processing. Include a neutral/off state, reset behavior, conservative gain handling, and clipping mitigation where feasible. Persist profiles as user preferences, while applying them only to compatible playback sessions. Keep protected provider playback within its permitted integration and do not inspect or reprocess protected streams.
-
-
 ## Smart playback and listening statistics
 
 Model playback capabilities per active source/engine rather than assuming every control is universal. Implement sleep timer as an app-level playback policy with lifecycle-safe behavior. Gapless playback, crossfade, playback speed, loudness normalization, and smart shuffle should be enabled only on compatible playback paths; provider-controlled playback must retain provider restrictions. Listening statistics should derive from locally stored playback events with privacy-session markers so private sessions are excluded from normal history/statistics by default. Keep analytics local-first and require explicit opt-in for external processing or synchronization. Avoid collecting more playback data than needed and expose understandable statistics controls.
@@ -184,3 +179,7 @@ Keep the baseline recommendation engine local-first, using user-approved favorit
 Place advanced AI-assisted discovery behind a separable, optional service interface. Candidate capabilities include mood-aware discovery, smart/generated mixes, taste analysis, artist exploration, and natural-language music discovery. Prefer on-device models or local heuristics when feasible. Any cloud-assisted operation that sends listening history or personal library information must require explicit informed opt-in, disclose the data involved and purpose, and remain disableable without impairing core local library/playback features.
 
 Recommendation outputs must retain source provenance and be checked against current provider capabilities and availability. A recommendation is not evidence of catalog access, playback rights, or download permission. Keep private listening sessions excluded from ordinary recommendation inputs by default, consistent with the privacy model.
+
+## V1 implementation
+
+V1 uses a simpler stack than the candidates above. See [V1 scope](V1_SCOPE.md).

@@ -4,7 +4,7 @@
 
 MUSE is a planned Android app inspired by the convenience of modern music discovery and library apps. It aims to bring supported music sources, local audio, playlists, and offline-capable music into one consistent experience.
 
-> **Project status: Planning only.** No application code or device changes have been started. Product decisions and open questions are tracked in this repository.
+> **Project status: v1 code written, not yet compiled or device-tested.** See [V1 scope](V1_SCOPE.md) and [build and test steps](BUILD.md).
 
 ## Product direction
 
@@ -43,7 +43,7 @@ YouTube search and metadata access do not grant permission to extract audio or c
 1. Keep this repository as the source of truth for MUSE decisions.
 2. Record confirmed decisions; label unconfirmed ideas as proposals.
 3. Update the relevant document whenever a requirement changes.
-4. Do not begin implementation, install tools, or modify devices until the user explicitly approves implementation.
+4. Implementation is approved for [V1 scope](V1_SCOPE.md) only. Ask before adding other features or modifying devices.
 5. Never silently delete completed downloads, imported music, playlists, or favorites.
 
 

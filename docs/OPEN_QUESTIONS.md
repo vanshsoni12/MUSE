@@ -47,9 +47,7 @@ Set default download limits, warning thresholds, and storage-location behavior.
 
 ## OQ-008 — Backup and restore
 
-**Status:** Not decided.
-
-Decide whether playlists, tags, preferences, and library metadata should have an export/import option. Any backup must preserve the user's control over personal data.
+**Status:** Resolved. See OQ-023 and D-033.
 
 ## OQ-009 — App name and branding
 
