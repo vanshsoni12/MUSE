@@ -7,6 +7,7 @@
 MUSE should provide a convenient personal music experience on Android, combining music discovery, a durable local library, playlists, and permitted offline listening.
 
 Primary goals:
+- Broad Android compatibility: support the widest practical range of Android versions and devices, with version-aware fallbacks where feasible. The exact minimum Android version must be established by a compatibility audit before implementation; literal support for every Android release/device is not promised.
 - A consistent and polished music interface.
 - Discover music through supported sources.
 - Import and play local audio files.
@@ -18,7 +19,7 @@ Primary goals:
 
 | Area | Decision |
 |---|---|
-| Platform | Android |
+| Platform | Android, targeting the widest practical version/device range (exact minimum pending compatibility validation) |
 | Use | Personal |
 | Discovery source | YouTube |
 | Download behavior | Hybrid and permission-aware |
