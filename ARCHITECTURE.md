@@ -127,3 +127,8 @@ Use a unified search interface over source-specific search adapters. Each adapte
 ## Recommendation and personalization architecture
 
 Keep basic recommendation inputs (local favorites, play history, recency, frequency, and available metadata) on-device by default. Design optional AI-assisted discovery behind a separable interface so it can use local heuristics/models where feasible and can be disabled independently. Any cloud-assisted processing that would transmit listening history or personal library information requires explicit user choice and clear disclosure. Store provenance for inferred mood/genre signals where practical, and ensure recommendation results retain source identity and actual availability/capability information.
+
+
+## Audio effects architecture
+
+Keep audio processing behind a capability-aware audio-effects layer associated with the active playback engine/session. The layer should report which effects and parameters are supported by the current source, device, and Android version. Persist user presets and custom profiles locally, but do not assume an effect can be applied to every provider's playback path or system-wide. Validate gain staging, clipping behavior, audio-session lifecycle, and effect cleanup when playback changes or ends. Provide a reliable bypass/neutral state.
