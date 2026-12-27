@@ -112,3 +112,8 @@ Lyrics should be handled through a provider-capability boundary, separate from p
 ## Queue capabilities
 
 Represent queue-management capabilities explicitly in the playback/source adapter contract. The shared queue presentation can offer a simple current/upcoming view across sources, while advanced mutations (reorder, remove, add, save as playlist) are enabled only when supported. Keep MUSE-managed local queue state distinct from provider-managed queues where their semantics differ; do not imply that a local queue edit changes a provider queue unless the integration confirms it.
+
+
+## Playlist capabilities
+
+Keep personal playlist metadata and membership in the local data layer for offline access. Model custom covers, descriptions, sort order, folders, and smart-playlist rules separately from underlying audio files. Playlist deletion removes playlist organization/membership, not the referenced media files. Collaborative playlists are out of scope for the initial local-first design unless a suitable authorized backend/provider and synchronization, identity, conflict-resolution, and privacy model are explicitly selected.
