@@ -37,3 +37,5 @@
 - Confirmed equalizer/audio effects Option C (Both): simple presets and controls plus an advanced, capability-aware audio section with multi-band EQ, preamp, custom profiles, and supported effects. Documented source/device/Android limitations and safe gain behavior. Updated product decisions, open questions, requirements, and architecture.
 
 - Researched Spotify's publicly documented product features and added a MUSE-specific feature benchmark/backlog covering playback polish, discovery, AI-assisted playlists/DJ, social listening, artist/track knowledge, listening insights, optional media types, and device integration. Added staged priorities and explicit provider, licensing, privacy, and YouTube/DRM boundaries. Updated README, requirements, player design, product decisions, and open questions. Planning only; no code started.
+
+- Confirmed audio visualizer Option C (Both): lightweight waveform/spectrum bars plus an optional advanced customizable visualizer studio. Added battery, reduced-motion, fallback, and source-capability constraints to player design, product decisions, open questions, requirements, and architecture. Planning only; no code started.
