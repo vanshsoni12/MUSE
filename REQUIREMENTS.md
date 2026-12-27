@@ -241,3 +241,18 @@ Confirmed direction: Both (Option C).
 - Make effect availability dependent on the active playback source, Android version, device, and audio engine.
 - Clearly indicate when an effect is unavailable; do not claim processing is system-wide unless it actually is.
 - Prevent avoidable clipping and use conservative gain defaults; provide a neutral/off mode.
+
+
+## 14. Spotify-benchmarked feature backlog
+
+MUSE will use the [Spotify Feature Benchmark](SPOTIFY_FEATURE_BENCHMARK.md) as an expanded product backlog. The intended feature families are:
+
+- **Playback polish:** sleep timer, gapless local playback, crossfade for compatible local playback, loudness normalization where supported, smart shuffle, and queue restore.
+- **Discovery:** personalized daily/weekly mixes, new-release tracking for followed artists, artist/song radio, prompted playlists, and optional AI DJ.
+- **Curation/social:** collaborative playlists, Blend-style shared taste playlists, share cards/links, and later Jam-style synchronized listening.
+- **Artist and track knowledge:** artist pages, follow artists, credits, permitted lyrics, SongDNA-style relationships, and sourced About-the-song context.
+- **Insights:** weekly listening snapshots, personal listening statistics, and an annual recap based on the history MUSE actually observed.
+- **Optional media expansion:** music videos, podcasts, and audiobooks only through authorized players/catalogs or user-owned files.
+- **Device integration:** supported Android audio routes and casting; remote multi-device control only if a real, secure, supported receiver/session architecture is available.
+
+These are product targets with staged priorities, not a promise that every Spotify feature can be reproduced or that every source supports every control. Backend-, licensing-, catalog-, or provider-dependent capabilities are later/optional. Local-first privacy, accurate source attribution, no DRM/YouTube extraction bypass, and no mandatory MUSE subscription remain requirements. See D-029.
