@@ -267,3 +267,14 @@ Confirmed direction: Both (Option C).
 - Make visualizer rendering optional, battery-conscious, and disableable.
 - Respect reduced-motion and accessibility preferences; provide a static or low-power fallback.
 - Use only audio/visualization data exposed by the active playback path and permitted by its source. Do not inspect protected streams or claim unsupported provider compatibility.
+
+
+### Notifications
+
+Confirmed direction: Both (Option C).
+
+- Provide essential permitted notifications for download progress, completion, failures, and important app/service status.
+- Offer optional advanced notifications for followed-artist releases, personalized discovery, listening reminders, and relevant library updates where supported.
+- Provide per-category preferences, global disable, and quiet hours or scheduling where practical.
+- Prevent duplicate or excessive notifications and avoid misleading users about playback/download availability.
+- Respect Android notification permission, notification channels, privacy choices, and source/provider limitations.
