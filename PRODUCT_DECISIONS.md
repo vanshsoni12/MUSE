@@ -265,3 +265,12 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Provide listening statistics such as listening time, top tracks/artists, and trends using local history by default; private listening sessions are excluded by default.
 - Keep advanced features optional and discoverable, preserve source restrictions, and accurately label unsupported capabilities.
 - Any future personalized/statistical cloud processing requires clear opt-in; do not transmit listening history externally by default.
+
+### D-037 — Device connectivity and external playback
+**Decision:** Option C — both basic Android audio connectivity and advanced integrations where officially supported.
+- Support standard Android audio routing and Bluetooth/wired headset controls for compatible playback paths, including play/pause, next/previous, and metadata where the device and source expose them.
+- Investigate Android Auto/media-browsing integration for eligible local and authorized media, subject to Android for Cars requirements, app-category eligibility, UX restrictions, and technical validation.
+- Consider casting and supported smart-speaker/receiver integrations only through documented, authorized protocols or provider SDKs.
+- Keep remote multi-device control and handoff conditional on a real supported receiver/session architecture; do not imply generic control of arbitrary devices.
+- Respect source playback restrictions, audio focus, route changes, connection loss, privacy, and device capabilities. Clearly indicate unsupported routes or controls.
+- Do not implement unauthorized receiver emulation, protected-stream interception, or playback-policy circumvention.
