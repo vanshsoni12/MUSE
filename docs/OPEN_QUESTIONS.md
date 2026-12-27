@@ -167,3 +167,10 @@ MUSE will support offline playback of eligible local/imported and completed down
 **Status:** Resolved — user selected C (Both).
 
 MUSE will provide simple equalizer presets and accessible adjustments, plus an optional advanced sound studio with multi-band EQ, preamp, custom profiles, and additional effects only where the device, audio session, and playback engine support them. Include neutral/off and reset controls, safe gain handling, and clear source/device capability messaging. Do not claim effects apply to every playback source. See D-035 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-026 — Smart listening experience
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will include sleep timer and gapless playback for compatible paths, plus supported advanced features such as crossfade, smart shuffle, loudness normalization, playback speed, and listening statistics. Availability depends on playback source/engine and must be communicated accurately. Statistics use local listening history by default; private listening is excluded by default. External processing/sharing requires explicit opt-in. See D-036 in [Product Decisions](../PRODUCT_DECISIONS.md).
