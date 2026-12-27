@@ -43,3 +43,10 @@ For native audio, evaluate AndroidX Media3, a media session, audio focus, notifi
 - Do not upsample and label it lossless.
 - Handle audio focus, calls, route changes, and interruptions.
 - Avoid unnecessary battery drain.
+
+
+## Mini-player
+
+**Decision:** Expandable mini-player bar (Option C).
+
+When playback is active while the user browses other screens, show a compact bar above bottom navigation. It should display essential track information and source-supported basic controls. Swiping up or tapping the bar opens the full Now Playing screen. Keep the mini-player consistent across the app, while ensuring its controls and status reflect the active source's actual capabilities.
