@@ -102,3 +102,8 @@ The presentation layer should host a shared expandable mini-player above the bot
 ## Now Playing presentation
 
 The full Now Playing destination should compose prominent artwork, an artwork-derived dynamic color treatment where practical, accessible playback controls, and expandable Lyrics and Queue sections. Lyrics and queue data must come through permitted source capabilities. The presentation layer should handle unavailable lyrics explicitly, preserve contrast and accessibility, and render only controls supported by the active playback adapter.
+
+
+## Lyrics integration
+
+Lyrics should be handled through a provider-capability boundary, separate from playback engines. A lyrics source may expose plain text, line-level timestamps, or finer-grained word timing, subject to its permissions and terms. The domain/presentation model should represent the available synchronization granularity explicitly so the UI can select plain lyrics, synchronized line-by-line display, or karaoke-style highlighting/auto-scroll only when supported. Do not infer timestamps, fabricate missing lyrics, or bypass provider restrictions. Keep provider attribution and availability state where required.
