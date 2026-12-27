@@ -79,7 +79,7 @@ Avoid storing provider credentials in the database or repository.
 
 ## Proposed screens
 
-- Home.
+- Home: hybrid personalized discovery plus recently played, Continue Listening, and quick library/favorites/playlist access.
 - Search.
 - Library.
 - Now Playing.
