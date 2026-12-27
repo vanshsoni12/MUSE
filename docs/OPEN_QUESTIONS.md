@@ -2,15 +2,12 @@
 
 Only unresolved decisions belong here. Do not treat proposals as confirmed requirements.
 
-## OQ-001 — Library organization
+## Resolved decisions
 
-**Status:** Awaiting user choice.
+### OQ-001 — Library organization
+**Status:** Resolved — user selected C (Advanced).
 
-- **A — Traditional:** Songs, Albums, Artists, Playlists, Favorites.
-- **B — Smart:** Traditional sections plus automatic mood, genre, recently played, and frequently played collections.
-- **C — Advanced:** Everything in B plus custom folders, tags, smart playlists, and powerful filtering.
-
-**Current recommendation:** C, because it offers the most control. This is only a recommendation; no choice has been made.
+MUSE will include traditional library sections, automatic smart collections, custom folders, user-defined tags, smart playlists, and powerful filtering. See D-011 in [Product Decisions](../PRODUCT_DECISIONS.md).
 
 ## OQ-002 — Minimum Android version
 
