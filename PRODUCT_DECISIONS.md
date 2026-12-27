@@ -151,3 +151,11 @@ The full Now Playing screen combines large artwork, dynamic colors inspired by t
 - The default queue is simple and easy to scan, showing the current and upcoming tracks.
 - An advanced/expanded queue provides reorder, remove, add, and save-as-playlist actions where supported.
 - Queue controls and playlist actions must reflect the active source's capabilities and restrictions.
+
+
+### D-025 — Playlist experience
+**Decision:** Option C — Both.
+- Keep core playlist creation and editing simple: create, rename, delete, add tracks, and remove tracks.
+- Provide advanced organization and customization: custom covers, descriptions, sorting, folders, and smart playlists.
+- Treat collaborative playlists as an optional capability only if a suitable provider/backend, synchronization model, privacy controls, and applicable permissions are established. Do not imply collaboration works offline or without supporting infrastructure.
+- Playlist operations must preserve user control and must not silently delete underlying audio files.
