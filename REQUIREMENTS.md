@@ -205,3 +205,15 @@ Confirmed direction: Both (Option C).
 - Support smart playlists based on user-configurable rules.
 - Treat collaborative playlists as optional and conditional on a suitable authorized service/backend, synchronization, and privacy controls.
 - Deleting a playlist must not silently delete the underlying audio files or other protected library content.
+
+
+### Search experience
+
+Confirmed direction: Both (Option C).
+
+- Provide simple search for songs, artists, albums, and playlists.
+- Provide optional advanced filters, including source, genre, duration, and other available metadata.
+- Support search history and suggestions.
+- Include typo-tolerant matching where practical.
+- Clearly identify the source of each result and distinguish metadata discovery from actual playback/offline availability.
+- Search only through authorized source interfaces and respect provider terms, quotas, and capability limits.
