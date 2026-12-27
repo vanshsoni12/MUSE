@@ -16,3 +16,4 @@
 - Confirmed that implementation has not started.
 - Confirmed broad Android compatibility as a product goal: target the widest practical OS-version/device range; exact minimum awaits dependency, API, and security compatibility validation.
 - Confirmed Spotify-inspired (but distinct) visual direction and free personal-use intent; no mandatory MUSE subscription/account, while third-party provider costs and restrictions remain applicable.
+- Confirmed adaptive theme: follow Android system appearance by default, with manual System/Dark/Light override.
