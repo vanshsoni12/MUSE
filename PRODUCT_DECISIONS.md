@@ -219,3 +219,14 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Evaluate encryption for sensitive local data and database-at-rest protection. Use Android Keystore-backed key management where appropriate; never hard-code encryption keys or store secrets in the public repository.
 - Minimize data collection, keep library/history local by default, explain any external data transfer, and require explicit opt-in for cloud-assisted processing that sends personal listening data.
 - Provide clear controls for history management and app-lock behavior. Do not claim the app lock protects files against a rooted/compromised device or forensic access.
+
+
+### D-033 — Backup and restore
+**Decision:** Option C — both manual local backup/restore and optional cloud backup/synchronization.
+- Provide user-initiated backup export and restore/import for the MUSE library and supported app data.
+- Offer optional scheduled cloud backup and synchronization only when a supported provider/backend is configured; it must not be required to use MUSE.
+- Make backup scope clear: playlists, metadata, tags, folders, favorites, settings and listening history where selected. Audio files are included only when the user chooses and the destination has sufficient space and source/file permissions allow it.
+- Provide backup status, last successful backup, destination, size, progress, and actionable failure messages.
+- Protect backups containing personal data with encryption and secure key handling; never embed credentials or encryption keys in the app or public repository.
+- Restore must preview contents and conflicts, avoid silently overwriting newer data, and never silently delete existing downloads or imported audio. Offer merge/replace choices where safe and explain limitations.
+- Cloud sync is opt-in, transparent, and independently disableable. Explain that third-party storage/provider costs, quotas, and privacy terms may apply.
