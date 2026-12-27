@@ -170,3 +170,15 @@ Confirmed direction: Hybrid.
 - Show lyrics only when available through a permitted source/integration; clearly indicate when unavailable and do not fabricate lyrics or bypass restrictions.
 - Show queue and playback controls only to the extent supported by the active source.
 - Respect Android accessibility settings and reduced-motion preferences.
+
+
+### Lyrics experience
+
+Confirmed direction: Both (Option C).
+
+- Show synchronized line-by-line lyrics by default when permitted timestamped lyrics are available.
+- Offer an optional karaoke-style mode with highlighting and automatic scrolling when the lyrics provider supplies sufficiently granular timing and permits it.
+- If only unsynchronized lyrics are available, display them plainly without implying timing accuracy.
+- Clearly handle unavailable lyrics.
+- Do not fabricate lyrics, scrape restricted sources, or bypass provider limitations.
+- Communicate availability and synchronization precision according to the actual provider data.
