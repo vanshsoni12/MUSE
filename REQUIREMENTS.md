@@ -26,6 +26,7 @@ Primary goals:
 | Background playback | Depends on source permissions and capabilities |
 | Audio quality | Adaptive |
 | Storage management | Advanced |
+| Library organization | Advanced: smart collections, folders, tags, smart playlists, filters |
 
 See [Product Decisions](PRODUCT_DECISIONS.md) for details.
 
@@ -43,7 +44,15 @@ YouTube discovery does not imply permission to download or extract audio.
 
 ## 4. Local music library
 
-Proposed capabilities:
+Confirmed organization direction: Advanced.
+
+The library should provide:
+- Traditional sections: Songs, Albums, Artists, Playlists, and Favorites.
+- Automatic smart collections, including mood, genre, recently played, and frequently played where data is available.
+- Custom folders.
+- User-defined tags.
+- Smart playlists based on user-configurable rules.
+- Powerful filtering and sorting.
 - Import audio using Android-supported file access.
 - Support common formats such as MP3, FLAC, M4A/AAC, WAV, and other formats supported by the playback engine.
 - Browse tracks and available metadata.
@@ -51,6 +60,8 @@ Proposed capabilities:
 - Mark favorites.
 - Retain library organization and metadata locally.
 - Continue browsing imported music without an internet connection.
+
+Mood and genre classifications may be inferred when source metadata is absent; inferred labels should be distinguishable and editable. Smart collections organize tracks but must not silently delete or alter source files.
 
 ## 5. Downloads
 
