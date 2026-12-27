@@ -118,3 +118,10 @@ Provide basic recommendations and optional personalized/AI-assisted discovery. P
 **Status:** Resolved — Option C (Both).
 
 Provide simple controls/presets plus an advanced audio section with multi-band EQ, preamp, custom profiles, and supported effects. Availability depends on the playback source, Android version, device, and audio engine; do not claim unsupported system-wide processing. Use safe gain behavior and provide a neutral/off option. See D-028 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-019 — Spotify-benchmarked feature prioritization
+
+**Status:** Feature families accepted into the planning backlog; detailed release ordering and technical feasibility remain to be validated.
+
+The benchmark is recorded in [Spotify Feature Benchmark](../SPOTIFY_FEATURE_BENCHMARK.md). Core candidates include sleep timer, gapless/crossfade for compatible local playback, normalization, smart shuffle, richer personalized discovery, artist follow/new-release alerts, prompted playlists, and listening insights. Backend-, catalog-, licensing-, or receiver-dependent items (AI DJ voice, Blend, Jam, social messaging, SongDNA data, music videos, podcasts/audiobooks, and remote device control) remain later/optional. No implementation has been authorized.
