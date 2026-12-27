@@ -5,6 +5,8 @@
 ## Design principles
 
 - Android-native experience with the widest practical OS-version and device compatibility.
+- Spotify-inspired interaction patterns are a visual reference only; MUSE must have its own brand identity and must not reuse Spotify assets or branding.
+- Design for free personal use without a mandatory MUSE subscription; keep third-party provider costs and permissions explicit.
 - Establish the exact minimum Android version through a pre-implementation compatibility audit; use version-aware APIs and fallbacks where practical.
 - Local-first library and metadata.
 - Clear separation between discovery, provider playback, local playback, and downloads.
