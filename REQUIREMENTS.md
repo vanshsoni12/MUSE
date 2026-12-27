@@ -146,3 +146,14 @@ Current direction:
 - Show unavailable or restricted content clearly.
 - Avoid unnecessary background network and battery use.
 - Keep source attribution and provenance visible where practical.
+
+
+## 12. Mini-player
+
+When playback is active and the user is browsing other MUSE destinations, show a compact expandable mini-player bar above bottom navigation.
+
+- Show essential track identity (such as artwork, title, and artist/source where available).
+- Provide basic playback controls only when supported by the active source.
+- Swiping up or tapping the mini-player opens the full Now Playing screen.
+- Keep it visually and behaviorally consistent across Home, Search, Library, and Downloads.
+- Do not imply controls or playback capabilities that the active source does not support.
