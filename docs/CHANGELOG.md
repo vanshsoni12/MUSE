@@ -27,3 +27,5 @@
 - Confirmed lyrics experience Option C (Both): synchronized line-by-line lyrics by default when permitted timestamps are available, plus optional karaoke-style highlighting/auto-scroll when provider timing supports it. Plain lyrics remain unsynchronized; no fabrication or restriction bypass. Updated player design, product decisions, open questions, requirements, and architecture.
 
 - Confirmed queue experience Option C (Both): simple current/upcoming queue by default and expanded queue management (reorder, remove, add, save as playlist) where supported. Updated player design, product decisions, open questions, requirements, and architecture.
+
+- Confirmed playlist experience Option C (Both): simple playlist creation/editing plus advanced covers, descriptions, sorting, folders, and smart playlists. Collaboration is conditional on a suitable backend/provider and privacy/synchronization design. Updated product decisions, open questions, requirements, and architecture.
