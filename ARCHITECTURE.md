@@ -4,7 +4,8 @@
 
 ## Design principles
 
-- Android-native experience.
+- Android-native experience with the widest practical OS-version and device compatibility.
+- Establish the exact minimum Android version through a pre-implementation compatibility audit; use version-aware APIs and fallbacks where practical.
 - Local-first library and metadata.
 - Clear separation between discovery, provider playback, local playback, and downloads.
 - Provider-specific rules enforced at the integration boundary.
