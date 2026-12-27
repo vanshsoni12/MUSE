@@ -9,24 +9,23 @@ plugins {
 android {
     namespace = "com.vansh.muse"
     compileSdk = 35
+    val localProps = Properties().apply {
+        val localFile = rootProject.file("local.properties")
+        if (localFile.exists()) localFile.inputStream().use { load(it) }
+    }
+    val youtubeApiKey = localProps.getProperty("YOUTUBE_API_KEY", "")
+    val escapedYoutubeApiKey = youtubeApiKey.replace("\\", "\\\\").replace("\"", "\\\"")
     defaultConfig {
         applicationId = "com.vansh.muse"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
+        buildConfigField("String", "YOUTUBE_API_KEY", "\"$escapedYoutubeApiKey\"")
     }
-    val localProps = Properties().apply {
-        val localFile = rootProject.file("local.properties")
-        if (localFile.exists()) localFile.inputStream().use { load(it) }
-    }
-    val youtubeApiKey = localProps.getProperty("YOUTUBE_API_KEY", "")
     buildFeatures {
         compose = true
         buildConfig = true
-    }
-    defaultConfig {
-        buildConfigField("String", "YOUTUBE_API_KEY", "\"$youtubeApiKey\"")
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

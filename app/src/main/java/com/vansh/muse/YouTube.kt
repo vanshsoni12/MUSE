@@ -14,6 +14,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
@@ -71,7 +74,7 @@ fun YouTubeSearchPanel(query: String, onQueryChange: (String) -> Unit, vm: MainV
         if (!vm.youtubeLoading && vm.youtubeError == null && vm.youtubeResults.isEmpty()) {
             Text("Search YouTube for music videos, live sessions and performances.", Modifier.padding(16.dp))
         }
-        LazyColumn(Modifier.fillMaxSize()) {
+        LazyColumn(Modifier.weight(1f)) {
             items(vm.youtubeResults, key = { it.id }) { video ->
                 ListItem(
                     modifier = Modifier.clickable { onPlay(video) },
@@ -88,7 +91,39 @@ fun YouTubeSearchPanel(query: String, onQueryChange: (String) -> Unit, vm: MainV
 @Composable
 fun YouTubePlayerScreen(video: YouTubeVideo, onBack: () -> Unit) {
     val context = LocalContext.current
+    val lifecycleOwner = LocalLifecycleOwner.current
+    var playerWebView by remember { mutableStateOf<WebView?>(null) }
     BackHandler(onBack = onBack)
+
+    DisposableEffect(lifecycleOwner, playerWebView) {
+        val observer = LifecycleEventObserver { _, event ->
+            when (event) {
+                Lifecycle.Event.ON_PAUSE -> {
+                    playerWebView?.evaluateJavascript(
+                        "document.querySelector('iframe')?.contentWindow?.postMessage(JSON.stringify({event:'command',func:'pauseVideo',args:[]}), '*')",
+                        null,
+                    )
+                    playerWebView?.onPause()
+                }
+                Lifecycle.Event.ON_RESUME -> playerWebView?.onResume()
+                else -> Unit
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose {
+            lifecycleOwner.lifecycle.removeObserver(observer)
+            playerWebView?.apply {
+                evaluateJavascript(
+                    "document.querySelector('iframe')?.contentWindow?.postMessage(JSON.stringify({event:'command',func:'pauseVideo',args:[]}), '*')",
+                    null,
+                )
+                stopLoading()
+                destroy()
+            }
+            playerWebView = null
+        }
+    }
+
     Column(Modifier.fillMaxSize()) {
         Row(Modifier.fillMaxWidth().padding(8.dp), horizontalArrangement = Arrangement.SpaceBetween) {
             TextButton(onClick = onBack) { Text("← Back") }
@@ -99,7 +134,7 @@ fun YouTubePlayerScreen(video: YouTubeVideo, onBack: () -> Unit) {
         AndroidView(
             modifier = Modifier.fillMaxWidth().height(240.dp),
             factory = {
-                WebView(context).apply {
+                WebView(context).also { playerWebView = it }.apply {
                     settings.javaScriptEnabled = true
                     settings.domStorageEnabled = true
                     settings.mediaPlaybackRequiresUserGesture = true
