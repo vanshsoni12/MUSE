@@ -111,3 +111,10 @@ Provide simple default search for songs, artists, albums, and playlists, with op
 **Status:** Resolved — Option C (Both).
 
 Provide basic recommendations and optional personalized/AI-assisted discovery. Prefer local-first processing of library and listening history; external sharing requires clear user choice and disclosure. Inferred labels must be distinguishable from source metadata and recommendations must respect source availability/permissions. See D-027 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-018 — Equalizer and audio effects
+
+**Status:** Resolved — Option C (Both).
+
+Provide simple controls/presets plus an advanced audio section with multi-band EQ, preamp, custom profiles, and supported effects. Availability depends on the playback source, Android version, device, and audio engine; do not claim unsupported system-wide processing. Use safe gain behavior and provide a neutral/off option. See D-028 in [Product Decisions](../PRODUCT_DECISIONS.md).
