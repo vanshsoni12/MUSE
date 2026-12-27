@@ -97,3 +97,10 @@ Provide a simple default queue and an advanced expanded view with reorder, remov
 **Status:** Resolved — Option C (Both).
 
 Support simple playlist creation/editing and advanced customization/organization, including covers, descriptions, sorting, folders, and smart playlists. Collaborative playlists remain conditional on a suitable backend/provider, synchronization, privacy, and permissions; they are not assumed to work offline. See D-025 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-016 — Search experience
+
+**Status:** Resolved — Option C (Both).
+
+Provide simple default search for songs, artists, albums, and playlists, with optional advanced filters, history, suggestions, typo tolerance, and metadata-based filters where available. Source integrations must expose only permitted search and playback/download capabilities. See D-026 in [Product Decisions](../PRODUCT_DECISIONS.md).
