@@ -114,3 +114,7 @@ The player offers a simple equalizer entry point with presets and supported basi
 ## Smart listening controls
 
 Expose common conveniences such as sleep timer and supported playback controls in a simple, uncluttered way. Advanced controls may include crossfade, smart shuffle, loudness normalization, and playback speed, but only when the current source/engine supports them. Show unavailable controls honestly rather than presenting nonfunctional toggles. Listening statistics are available as a separate library/insights experience and use local history by default; private sessions are excluded by default.
+
+## Device connectivity
+
+The player should support ordinary Android audio routes and Bluetooth/wired headset controls where the active playback path exposes them. Show connection and route state clearly, and handle device changes or disconnects without losing local queue state where feasible. Advanced destinations such as Android Auto, casting, smart speakers, and external receivers are conditional integrations: expose them only when the device, source, official API, and app eligibility support the requested action. Remote handoff or multi-device controls must not be presented as universal features. Respect source restrictions and Android media-session/audio-focus behavior.
