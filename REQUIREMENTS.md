@@ -278,3 +278,18 @@ Confirmed direction: Both (Option C).
 - Provide per-category preferences, global disable, and quiet hours or scheduling where practical.
 - Prevent duplicate or excessive notifications and avoid misleading users about playback/download availability.
 - Respect Android notification permission, notification channels, privacy choices, and source/provider limitations.
+
+
+### Privacy and security
+
+Confirmed direction: Both (Option C).
+
+- Provide clear baseline privacy settings and optional app lock.
+- Support biometric authentication where available, with secure device-credential fallback.
+- Provide private listening mode that excludes sessions from ordinary listening history and personalization by default.
+- Allow selected playlists/collections to be hidden from normal app surfaces; clearly explain that hiding is not encryption.
+- Evaluate encryption for sensitive local data and use Android Keystore-backed key management where appropriate.
+- Keep personal library and listening history local by default; minimize collection and require explicit informed opt-in before external services receive listening history or personal library data.
+- Provide user controls for history and privacy preferences.
+- Never hard-code secrets or encryption keys, and never commit credentials to the public repository.
+- Describe app-lock and encryption limitations accurately; do not claim protection against a compromised/rooted device or all forensic access.
