@@ -23,3 +23,5 @@
 - Confirmed mini-player Option C: a compact expandable bar above bottom navigation while playback is active; swipe up or tap to open full Now Playing. Updated player design, product decisions, open questions, requirements, and architecture.
 
 - Confirmed Now Playing layout Option C (Hybrid): large artwork, artwork-inspired dynamic colors, clean controls, and expandable Lyrics and Queue sections, with source-permission and accessibility constraints. Updated player design, product decisions, open questions, requirements, and architecture.
+
+- Confirmed lyrics experience Option C (Both): synchronized line-by-line lyrics by default when permitted timestamps are available, plus optional karaoke-style highlighting/auto-scroll when provider timing supports it. Plain lyrics remain unsynchronized; no fabrication or restriction bypass. Updated player design, product decisions, open questions, requirements, and architecture.
