@@ -56,3 +56,9 @@ Decide whether playlists, tags, preferences, and library metadata should have an
 **Status:** Working name.
 
 MUSE is the project name for now. Final package identity, icon, and branding can be decided later.
+
+## OQ-010 — Bottom navigation
+
+**Status:** Resolved — Option C.
+
+Bottom navigation destinations: Home, Search, Library, and Downloads. Settings will be accessed from within Library rather than as a bottom-navigation destination. See D-020 in [Product Decisions](../PRODUCT_DECISIONS.md).
