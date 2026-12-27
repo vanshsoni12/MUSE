@@ -48,3 +48,16 @@ Warnings should explain:
 - Preferred storage location and Android scoped-storage behavior.
 - Whether cleanup suggestions should be proactive or only user-requested.
 - How to represent files that are moved or deleted outside MUSE.
+
+
+## Backup and restore
+
+- Provide manual export/import to a user-selected local destination.
+- Offer optional scheduled cloud backup/synchronization only when a supported provider is configured; never require cloud access for normal MUSE use.
+- Let users select what is backed up: playlists, metadata, tags, folders, favorites, settings, listening history, and optionally eligible local audio files.
+- Show backup size, destination, progress, last successful run, and clear failure/retry information.
+- Validate backup integrity and format version before restore.
+- Preview restore contents and conflicts before applying changes. Prefer safe merge behavior and explicit confirmation for replacement.
+- Never silently delete completed downloads, imported audio, or newer library data during restore.
+- Encrypt personal backup data appropriately and keep key material out of the repository and logs.
+- Explain cloud provider privacy terms, quotas, and possible costs; cloud backup remains opt-in and independently disableable.
