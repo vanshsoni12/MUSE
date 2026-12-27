@@ -67,6 +67,15 @@ Proposed capabilities:
 
 YouTube discovery does not imply permission to download or extract audio.
 
+Confirmed discovery direction: Both (Option C).
+- Keep everyday search simple and fast for songs, artists, albums, and playlists.
+- Provide advanced multi-source discovery across YouTube, the local library, and other authorized providers where official interfaces and terms permit.
+- Offer filters such as source, genre, duration, artist, album, and other available metadata.
+- Include new-release and related-music exploration only where reliable, permitted metadata is available.
+- Preserve source identity, attribution, and playback/download capability on every result; discovery never implies rights or availability.
+- Keep personalization local-first where practical and honor privacy settings and opt-in requirements.
+- Do not extract YouTube audio, create unauthorized offline copies, or bypass player restrictions.
+
 ## 6. Local music library
 
 Confirmed organization direction: Advanced.
