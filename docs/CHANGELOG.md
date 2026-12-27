@@ -11,5 +11,6 @@
 - Recorded adaptive audio quality.
 - Recorded advanced storage-management requirements and protected-content rules.
 - Added proposed architecture and staged roadmap.
-- Recorded library organization as an open decision.
+- Confirmed advanced library organization (Option C): traditional sections, smart collections, custom folders, tags, smart playlists, and powerful filtering.
+- Closed the library-organization open question and updated requirements and architecture notes.
 - Confirmed that implementation has not started.
