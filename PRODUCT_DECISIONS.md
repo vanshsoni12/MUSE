@@ -209,3 +209,13 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Optional advanced notifications may include followed-artist release alerts, personalized discovery suggestions, listening reminders, and other useful library updates where data and permissions allow.
 - Provide per-category controls, quiet hours or notification scheduling where practical, and a global disable option.
 - Avoid spam, duplicate alerts, misleading availability claims, and unnecessary collection or transmission of listening data. Notifications must respect Android notification permission and channel behavior.
+
+
+### D-032 — Privacy and security
+**Decision:** Option C — practical baseline protection plus advanced, user-configurable privacy controls.
+- Provide clear privacy settings and an optional app lock; support biometric authentication where available, with secure device-credential fallback.
+- Offer private listening mode that does not add sessions to ordinary listening history or use them for personalization, unless the user explicitly chooses otherwise.
+- Allow users to hide selected playlists/collections from ordinary app surfaces; hiding is a presentation/privacy convenience, not encryption or protection against device-level access.
+- Evaluate encryption for sensitive local data and database-at-rest protection. Use Android Keystore-backed key management where appropriate; never hard-code encryption keys or store secrets in the public repository.
+- Minimize data collection, keep library/history local by default, explain any external data transfer, and require explicit opt-in for cloud-assisted processing that sends personal listening data.
+- Provide clear controls for history management and app-lock behavior. Do not claim the app lock protects files against a rooted/compromised device or forensic access.
