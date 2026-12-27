@@ -24,6 +24,7 @@ YouTube search and metadata access do not grant permission to extract audio or c
 
 - [Project status](PROJECT_STATUS.md)
 - [Requirements](REQUIREMENTS.md)
+- [Spotify feature benchmark](SPOTIFY_FEATURE_BENCHMARK.md)
 - [Product decisions](PRODUCT_DECISIONS.md)
 - [Architecture proposal](ARCHITECTURE.md)
 - [Roadmap](ROADMAP.md)
@@ -41,3 +42,8 @@ YouTube search and metadata access do not grant permission to extract audio or c
 3. Update the relevant document whenever a requirement changes.
 4. Do not begin implementation, install tools, or modify devices until the user explicitly approves implementation.
 5. Never silently delete completed downloads, imported music, playlists, or favorites.
+
+
+## Feature benchmark
+
+MUSE uses a researched Spotify feature benchmark to guide its own feature roadmap. The benchmark separates core playback/discovery features from advanced social and provider-dependent expansions; it does not imply Spotify catalog access or permission to copy restricted functionality. See [Spotify Feature Benchmark](SPOTIFY_FEATURE_BENCHMARK.md).
