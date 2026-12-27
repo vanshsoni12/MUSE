@@ -19,7 +19,7 @@ The user wants the widest practical Android compatibility. Before implementation
 
 **Status:** Direction resolved; detailed design system pending.
 
-User wants a Spotify-inspired music-app experience, while keeping MUSE's own identity. MUSE is intended to be free for personal use, with no mandatory MUSE subscription or paid MUSE account. Third-party services, APIs, and licensed content may still have their own costs and restrictions. Detailed colors, typography, artwork treatment, density, and theme behavior remain to be designed. See D-013 in [Product Decisions](../PRODUCT_DECISIONS.md).
+User wants a Spotify-inspired music-app experience, while keeping MUSE's own identity. MUSE is intended to be free for personal use, with no mandatory MUSE subscription or paid MUSE account. Third-party services, APIs, and licensed content may still have their own costs and restrictions. Theme behavior is resolved: follow the Android system by default, with a manual System/Dark/Light override. Detailed colors, typography, artwork treatment, and density remain to be designed. See D-013 in [Product Decisions](../PRODUCT_DECISIONS.md).
 
 ## OQ-004 — Supported authorized download providers
 
