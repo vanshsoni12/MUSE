@@ -186,3 +186,9 @@ MUSE will support basic Android audio routing and Bluetooth/wired headset media 
 **Status:** Resolved — user selected C (Both).
 
 MUSE will provide simple search and discovery by default, plus advanced multi-source exploration across YouTube discovery, the local library, and other authorized providers where their official interfaces and terms allow. Filters, new-release discovery, related music, and metadata-rich exploration are conditional on reliable data and provider capabilities. Every result must retain source identity and actual playback/download availability. YouTube discovery does not grant audio extraction or download rights. See D-038 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-029 — Personalization depth
+**Status:** Resolved — user selected C (Both).
+
+Provide basic recommendations by default using favorites, recent/frequent listening, history, and available metadata. Offer optional advanced AI-assisted personalization such as mood-aware discovery, smart mixes, taste analysis, and natural-language music discovery where feasible. Keep processing local-first where practical; external processing of listening history or personal library data requires explicit informed opt-in. Inferred signals must be distinguishable from verified metadata and recommendations must respect source availability and permissions. See D-039 in [Product Decisions](../PRODUCT_DECISIONS.md).
