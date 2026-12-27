@@ -217,3 +217,15 @@ Confirmed direction: Both (Option C).
 - Include typo-tolerant matching where practical.
 - Clearly identify the source of each result and distinguish metadata discovery from actual playback/offline availability.
 - Search only through authorized source interfaces and respect provider terms, quotas, and capability limits.
+
+
+### Music recommendations
+
+Confirmed direction: Both (Option C).
+
+- Provide basic recommendations such as recently/frequently played and similar tracks or artists where metadata supports them.
+- Offer optional personalized/AI-assisted discovery, potentially including listening-pattern insights, mood-aware discovery, artist exploration, and generated mixes where technically feasible.
+- Prefer on-device/local-first personalization using the user's library and listening history.
+- Do not transmit listening history to external services without clear user choice and disclosure.
+- Distinguish inferred mood/genre labels and recommendations from verified source metadata; allow users to correct or ignore inferred labels.
+- Never imply a recommendation is available to play or download unless the relevant source permits it.
