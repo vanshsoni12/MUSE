@@ -142,3 +142,8 @@ Treat visualization as an optional presentation feature backed by a capability-a
 ## Notification architecture
 
 Use Android notification channels and a notification coordinator that receives typed events from download, library, discovery, and artist-following features. Keep notification categories independently configurable and support global disable plus quiet-hours/scheduling policy where practical. Notifications must be generated only from verified app/source events, avoid duplicate delivery, and respect Android runtime permission and channel settings. Keep personal listening data local unless the user explicitly opts into an external service that needs it.
+
+
+## Privacy and security architecture
+
+Keep privacy-sensitive library and listening-history data on-device by default. Define explicit data boundaries for optional cloud/AI integrations and require a clear opt-in before transmitting personal listening data. Use Android Keystore-backed key management for encryption keys where appropriate; assess what data requires encryption at rest and avoid custom cryptography. Implement app lock through supported device authentication APIs with a secure credential fallback, and design private listening as a distinct session policy excluded from normal history and personalization by default. Model hidden playlists as UI visibility controls, not as encrypted secrets. Avoid logging sensitive metadata, never embed credentials in the app or repository, and document realistic security limits for compromised devices.
