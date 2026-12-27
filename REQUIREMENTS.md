@@ -229,3 +229,15 @@ Confirmed direction: Both (Option C).
 - Do not transmit listening history to external services without clear user choice and disclosure.
 - Distinguish inferred mood/genre labels and recommendations from verified source metadata; allow users to correct or ignore inferred labels.
 - Never imply a recommendation is available to play or download unless the relevant source permits it.
+
+
+### Equalizer and audio effects
+
+Confirmed direction: Both (Option C).
+
+- Provide easy-to-use sound presets and basic controls.
+- Provide advanced controls where supported, including a multi-band equalizer, preamp, bass enhancement, reverb, virtualizer, limiter, and custom profiles.
+- Allow users to save, select, reset, and disable profiles.
+- Make effect availability dependent on the active playback source, Android version, device, and audio engine.
+- Clearly indicate when an effect is unavailable; do not claim processing is system-wide unless it actually is.
+- Prevent avoidable clipping and use conservative gain defaults; provide a neutral/off mode.
