@@ -18,3 +18,4 @@
 - Confirmed Spotify-inspired (but distinct) visual direction and free personal-use intent; no mandatory MUSE subscription/account, while third-party provider costs and restrictions remain applicable.
 - Confirmed adaptive theme: follow Android system appearance by default, with manual System/Dark/Light override.
 - Confirmed hybrid Home screen: discovery and personalized recommendations alongside prominent access to the user's own library, favorites, and playlists.
+- Confirmed bottom navigation Option C: Home, Search, Library, Downloads; Settings will be accessed from within Library. Updated product decisions, open questions, requirements, and architecture.
