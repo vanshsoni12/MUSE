@@ -28,6 +28,8 @@ fun App(vm: MainViewModel) {
     var tab by remember { mutableIntStateOf(0) }
     var detail by remember { mutableStateOf<String?>(null) }
     var query by remember { mutableStateOf("") }
+    var youtubeMode by remember { mutableStateOf(false) }
+    var youtubePlayer by remember { mutableStateOf<YouTubeVideo?>(null) }
     var sort by remember { mutableStateOf("Title") }
     var player by remember { mutableStateOf(false) }
     var menu by remember { mutableStateOf(false) }
@@ -43,6 +45,10 @@ fun App(vm: MainViewModel) {
         if (it != null) toast(if (vm.restore(it)) "Backup merged" else "That file is not a MUSE backup")
     }
 
+    if (youtubePlayer != null) {
+        YouTubePlayerScreen(youtubePlayer!!) { youtubePlayer = null }
+        return
+    }
     if (player && vm.state.current != null) {
         NowPlaying(vm) { player = false }
         return
@@ -157,17 +163,25 @@ fun App(vm: MainViewModel) {
                     songList(vm.songs.sortedByDescending { it.dateAdded }.take(10))
                 }
                 "Search" -> {
-                    OutlinedTextField(
-                        query, { query = it },
-                        Modifier.fillMaxWidth().padding(horizontal = 16.dp),
-                        singleLine = true,
-                        label = { Text("Title, artist or album") },
-                        leadingIcon = { Icon(Icons.Default.Search, null) },
-                    )
-                    val words = query.trim().lowercase().split(" ").filter { it.isNotEmpty() }
-                    val results = if (words.isEmpty()) emptyList()
-                    else sorted.filter { song -> words.all { it in song.legacyKey } }
-                    LazyColumn(Modifier.fillMaxSize()) { songList(results) }
+                    Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        FilterChip(selected = !youtubeMode, onClick = { youtubeMode = false }, label = { Text("On device") })
+                        FilterChip(selected = youtubeMode, onClick = { youtubeMode = true }, label = { Text("YouTube") })
+                    }
+                    if (youtubeMode) {
+                        YouTubeSearchPanel(query, { query = it }, vm) { youtubePlayer = it }
+                    } else {
+                        OutlinedTextField(
+                            query, { query = it },
+                            Modifier.fillMaxWidth().padding(horizontal = 16.dp),
+                            singleLine = true,
+                            label = { Text("Title, artist or album") },
+                            leadingIcon = { Icon(Icons.Default.Search, null) },
+                        )
+                        val words = query.trim().lowercase().split(" ").filter { it.isNotEmpty() }
+                        val results = if (words.isEmpty()) emptyList()
+                        else sorted.filter { song -> words.all { it in song.legacyKey } }
+                        LazyColumn(Modifier.fillMaxSize()) { songList(results) }
+                    }
                 }
                 else -> {
                     ScrollableTabRow(tab, edgePadding = 8.dp) {

@@ -52,6 +52,35 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         private set
     var theme by mutableStateOf(store.theme)
         private set
+    var youtubeResults by mutableStateOf<List<YouTubeVideo>>(emptyList())
+        private set
+    var youtubeLoading by mutableStateOf(false)
+        private set
+    var youtubeError by mutableStateOf<String?>(null)
+        private set
+
+    fun searchYouTube(query: String) {
+        val cleaned = query.trim()
+        if (cleaned.isEmpty() || youtubeLoading) return
+        if (BuildConfig.YOUTUBE_API_KEY.isBlank()) {
+            youtubeError = "Add YOUTUBE_API_KEY to local.properties, then sync Gradle."
+            youtubeResults = emptyList()
+            return
+        }
+        viewModelScope.launch {
+            youtubeLoading = true
+            youtubeError = null
+            val result = withContext(Dispatchers.IO) {
+                runCatching { YouTubeSearchApi.search(cleaned, BuildConfig.YOUTUBE_API_KEY) }
+            }
+            result.onSuccess { youtubeResults = it }
+                .onFailure {
+                    youtubeResults = emptyList()
+                    youtubeError = it.message ?: "YouTube search failed. Try again."
+                }
+            youtubeLoading = false
+        }
+    }
 
     /** Bumped whenever stored data changes so that screens read it again. */
     var revision by mutableIntStateOf(0)

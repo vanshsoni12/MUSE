@@ -1,18 +1,18 @@
 # MUSE — V1 Scope
 
-V1 is a local-file Android player. All other decisions stay in the backlog.
+V1 starts as a local-file Android player. The approved v1-app branch adds YouTube video discovery and foreground embedded playback; online videos remain separate from the local audio queue.
 
 ## Included
 - Songs, albums, artists, folders, playlists, favorites
-- Home (recently played, most played, recently added), Search, Library
+- Home (recently played, most played, recently added), local Search, YouTube Search, Library
 - Background playback, notification and headset controls, audio focus
 - Mini-player, Now Playing, queue editing, shuffle, repeat, speed
 - Queue restore, sleep timer, device equalizer, theme choice
 - Manual backup and restore of favorites, playlists and play counts
 
 ## Not included
-- YouTube, downloads (no authorized provider chosen), cloud sync
-- Lyrics, visualizer, crossfade, loudness normalization
+- Downloads (no authorized provider chosen), cloud sync
+- Background YouTube playback, audio extraction, YouTube downloads; lyrics, visualizer, crossfade, loudness normalization
 - Tags, smart playlists, custom covers, app lock, private listening
 - Android Auto, casting, AI features, notifications beyond playback
 

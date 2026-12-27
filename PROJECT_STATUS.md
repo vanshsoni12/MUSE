@@ -1,6 +1,6 @@
 # MUSE — Project Status
 
-**Status:** v1 builds successfully; not yet device-tested  
+**Status:** YouTube search and embedded-player integration added on v1-app; build/runtime verification pending  
 **Implementation:** v1 only, see [V1 scope](V1_SCOPE.md)  
 **Last updated:** 2026-12-27
 
@@ -40,4 +40,4 @@ Install the APK, run the checklist in [BUILD.md](BUILD.md), and fix what fails. 
 
 ## Next item
 
-Test on a phone.
+Build with a local YouTube API key and verify search plus embedded playback in the Android Studio Emulator. No physical-device testing is authorized.
