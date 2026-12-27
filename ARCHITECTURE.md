@@ -137,3 +137,8 @@ Keep audio processing behind a capability-aware audio-effects layer associated w
 ## Audio visualizer architecture
 
 Treat visualization as an optional presentation feature backed by a capability-aware visualization-data interface. Native/local playback may expose suitable audio-session or analysis data where supported; provider integrations expose only what their official playback path permits. Keep visualization work off critical playback paths, throttle rendering to control battery use, and support basic waveform/spectrum presentation plus optional advanced visual modes. Provide disable, low-power/static fallback, and reduced-motion handling. Never attempt to extract or inspect protected provider streams.
+
+
+## Notification architecture
+
+Use Android notification channels and a notification coordinator that receives typed events from download, library, discovery, and artist-following features. Keep notification categories independently configurable and support global disable plus quiet-hours/scheduling policy where practical. Notifications must be generated only from verified app/source events, avoid duplicate delivery, and respect Android runtime permission and channel settings. Keep personal listening data local unless the user explicitly opts into an external service that needs it.
