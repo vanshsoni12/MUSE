@@ -61,3 +61,13 @@ Warnings should explain:
 - Never silently delete completed downloads, imported audio, or newer library data during restore.
 - Encrypt personal backup data appropriately and keep key material out of the repository and logs.
 - Explain cloud provider privacy terms, quotas, and possible costs; cloud backup remains opt-in and independently disableable.
+
+
+## Offline library and cache policy
+
+- Keep core library metadata, playlists, favorites, folders, tags, and settings available offline.
+- Cache artwork and supplemental metadata only where source terms permit; expose cache usage and safe cleanup controls.
+- Distinguish regenerable cache from completed audio downloads and user-imported files.
+- Never silently delete completed downloads or imported audio to make room for cache or other downloads.
+- Clearly show which tracks are playable offline, online-only, missing locally, or require provider validation.
+- Queue downloads and cloud sync while offline and resume based on user settings and connectivity.
