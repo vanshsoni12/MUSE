@@ -15,6 +15,7 @@ MUSE is a planned Android app inspired by the convenience of modern music discov
 - One unified player interface, with the correct playback engine for each source.
 - Adaptive audio quality and advanced storage controls.
 - Bluetooth/Android audio routing plus planned, capability-gated Android Auto, casting, and supported receiver integrations.
+- Simple music search with planned advanced discovery across YouTube, local music, and other authorized sources.
 - No mandatory MUSE account or MUSE subscription is planned.
 
 ## Important source boundary
