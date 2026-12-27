@@ -97,3 +97,8 @@ Do not build a generic downloader that attempts to extract media from arbitrary 
 ## Mini-player presentation
 
 The presentation layer should host a shared expandable mini-player above the bottom navigation while playback is active. It reflects shared playback state, displays only metadata available from the current source, and exposes only source-supported controls. Tapping it or swiping up navigates to the full Now Playing screen. The mini-player is a persistent playback surface, not a navigation destination.
+
+
+## Now Playing presentation
+
+The full Now Playing destination should compose prominent artwork, an artwork-derived dynamic color treatment where practical, accessible playback controls, and expandable Lyrics and Queue sections. Lyrics and queue data must come through permitted source capabilities. The presentation layer should handle unavailable lyrics explicitly, preserve contrast and accessibility, and render only controls supported by the active playback adapter.
