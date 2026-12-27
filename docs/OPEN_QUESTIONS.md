@@ -21,31 +21,37 @@ The user wants the widest practical Android compatibility. Before implementation
 
 User wants a Spotify-inspired music-app experience, while keeping MUSE's own identity. MUSE is intended to be free for personal use, with no mandatory MUSE subscription or paid MUSE account. Third-party services, APIs, and licensed content may still have their own costs and restrictions. Theme behavior is resolved: follow the Android system by default, with a manual System/Dark/Light override. Detailed colors, typography, artwork treatment, and density remain to be designed. See D-013 in [Product Decisions](../PRODUCT_DECISIONS.md).
 
-## OQ-004 — Supported authorized download providers
+## OQ-004 — Home screen layout
+
+**Status:** Resolved — Hybrid.
+
+Combine personalized discovery and recommendations with recently played, Continue Listening, and prominent shortcuts to the user's own library, favorites, and playlists. Keep recommendations from overwhelming the user's collection. See D-014 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+## OQ-005 — Supported authorized download providers
 
 **Status:** Not decided.
 
 Identify providers that explicitly permit the intended offline-download integration. Do not promise downloads until their current terms and technical capabilities have been verified.
 
-## OQ-005 — YouTube integration approach
+## OQ-006 — YouTube integration approach
 
 **Status:** Needs technical and policy verification before implementation.
 
 Confirm the currently supported official player integration, API access, quota, and platform requirements.
 
-## OQ-006 — Storage defaults
+## OQ-007 — Storage defaults
 
 **Status:** Not decided.
 
 Set default download limits, warning thresholds, and storage-location behavior.
 
-## OQ-007 — Backup and restore
+## OQ-008 — Backup and restore
 
 **Status:** Not decided.
 
 Decide whether playlists, tags, preferences, and library metadata should have an export/import option. Any backup must preserve the user's control over personal data.
 
-## OQ-008 — App name and branding
+## OQ-009 — App name and branding
 
 **Status:** Working name.
 
