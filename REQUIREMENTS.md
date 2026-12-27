@@ -192,3 +192,16 @@ Confirmed direction: Both (Option C).
 - Provide an expanded queue with reorder, remove, and add-track actions where supported.
 - Allow saving the current queue as a playlist where the active source and playlist model permit it.
 - Clearly communicate source restrictions and never show unsupported queue actions as available.
+
+
+### Playlist experience
+
+Confirmed direction: Both (Option C).
+
+- Support creating, renaming, and deleting playlists.
+- Support adding tracks to and removing tracks from playlists.
+- Support custom playlist covers and descriptions.
+- Support playlist sorting and organization into folders.
+- Support smart playlists based on user-configurable rules.
+- Treat collaborative playlists as optional and conditional on a suitable authorized service/backend, synchronization, and privacy controls.
+- Deleting a playlist must not silently delete the underlying audio files or other protected library content.
