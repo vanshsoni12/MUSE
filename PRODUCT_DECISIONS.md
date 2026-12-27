@@ -96,19 +96,24 @@ The design may take inspiration from familiar music-app patterns such as a dark 
 
 **Cost boundary:** No mandatory MUSE subscription or paid MUSE account is intended. This does not guarantee that third-party music services, API access, licensed content, or offline features are free. Source-specific terms and permissions still apply.
 
-### D-014 — Supported authorized download providers
+### D-014 — Home screen layout
+**Decision:** Hybrid Home combining personalized discovery with quick access to the user's own music.
+
+The Home should include recently played, Continue Listening, personalized recommendations/collections where data is available, discovery and playlist surfaces, plus prominent shortcuts to the user's library, favorites, and playlists. Recommendations must not overwhelm or hide the user's own collection.
+
+### D-015 — Supported authorized download providers
 **Status:** Not decided.
 
-### D-015 — YouTube integration approach
+### D-016 — YouTube integration approach
 **Status:** Needs technical and policy verification before implementation.
 
-### D-016 — Storage defaults
+### D-017 — Storage defaults
 **Status:** Not decided.
 
-### D-017 — Backup and restore
+### D-018 — Backup and restore
 **Status:** Not decided.
 
-### D-018 — App name and branding
+### D-019 — App name and branding
 **Status:** Working name. MUSE is the project name for now.
 
 ## Change control
