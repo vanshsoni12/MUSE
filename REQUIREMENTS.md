@@ -320,3 +320,16 @@ Confirmed direction: Both (Option C).
 - Pause or queue downloads and cloud synchronization while offline; resume according to connectivity and user preferences.
 - Do not promise offline playback for YouTube or any provider content unless officially supported and permitted.
 - Cache eviction must never silently remove completed audio downloads or user-imported music.
+
+
+### Audio customization and effects
+
+Confirmed direction: Both (Option C).
+
+- Provide an accessible basic equalizer with presets and simple supported adjustments.
+- Offer an advanced sound studio with multi-band EQ, preamp, custom profiles, and optional supported effects such as bass boost, reverb, virtualizer, or limiter.
+- Detect or otherwise accurately represent device, audio-session, and playback-engine capabilities; effects must be source-aware.
+- Provide neutral/off, reset, and safe gain controls; prevent or mitigate clipping where feasible.
+- Save and switch user profiles where supported.
+- Explain when an effect is unavailable, overridden by system/vendor processing, or unsupported by the current playback source.
+- Never claim universal/global processing and never process protected streams outside their permitted playback path.
