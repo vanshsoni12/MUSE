@@ -174,3 +174,9 @@ MUSE will provide simple equalizer presets and accessible adjustments, plus an o
 **Status:** Resolved — user selected C (Both).
 
 MUSE will include sleep timer and gapless playback for compatible paths, plus supported advanced features such as crossfade, smart shuffle, loudness normalization, playback speed, and listening statistics. Availability depends on playback source/engine and must be communicated accurately. Statistics use local listening history by default; private listening is excluded by default. External processing/sharing requires explicit opt-in. See D-036 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+## OQ-027 — Device connectivity and external playback
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will support basic Android audio routing and Bluetooth/wired headset media controls, and investigate advanced integrations such as Android Auto, casting, supported smart speakers, and external receivers where official APIs, app eligibility, provider permissions, and device capabilities allow. Remote multi-device control/handoff remains conditional on a real supported receiver/session architecture. All integrations must respect source restrictions and clearly expose capability limits. See D-037 in [Product Decisions](../PRODUCT_DECISIONS.md).
