@@ -117,3 +117,8 @@ Represent queue-management capabilities explicitly in the playback/source adapte
 ## Playlist capabilities
 
 Keep personal playlist metadata and membership in the local data layer for offline access. Model custom covers, descriptions, sort order, folders, and smart-playlist rules separately from underlying audio files. Playlist deletion removes playlist organization/membership, not the referenced media files. Collaborative playlists are out of scope for the initial local-first design unless a suitable authorized backend/provider and synchronization, identity, conflict-resolution, and privacy model are explicitly selected.
+
+
+## Search architecture
+
+Use a unified search interface over source-specific search adapters. Each adapter declares supported query types, filters, pagination, quotas, and result capabilities. Normalize results for presentation while preserving source identity, attribution, and provider-specific identifiers. Search history and local-library indexing can remain on-device. Suggestions and typo tolerance may combine local indexing with provider-supported search, but must not imply availability or playback rights that a result does not have.
