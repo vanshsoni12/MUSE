@@ -8,7 +8,8 @@ MUSE should provide a convenient personal music experience on Android, combining
 
 Primary goals:
 - Broad Android compatibility: support the widest practical range of Android versions and devices, with version-aware fallbacks where feasible. The exact minimum Android version must be established by a compatibility audit before implementation; literal support for every Android release/device is not promised.
-- A consistent and polished music interface.
+- A Spotify-inspired but distinct music interface, with a premium-feeling Home, Search, Library, playlist, and Now Playing experience.
+- Free personal use with no mandatory MUSE subscription or paid MUSE account; third-party provider costs and restrictions remain separate.
 - Discover music through supported sources.
 - Import and play local audio files.
 - Save music for offline use only when the source grants that capability.
@@ -20,7 +21,7 @@ Primary goals:
 | Area | Decision |
 |---|---|
 | Platform | Android, targeting the widest practical version/device range (exact minimum pending compatibility validation) |
-| Use | Personal |
+| Use | Personal; MUSE intended to be free with no mandatory MUSE subscription/account |
 | Discovery source | YouTube |
 | Download behavior | Hybrid and permission-aware |
 | Player design | Unified interface; source-appropriate engines |
@@ -106,6 +107,8 @@ Streaming integrations must follow their own playback rules. YouTube playback mu
 ## 8. Accounts, privacy, and cost
 
 Current direction:
+- MUSE is intended to be free for personal use, with no mandatory MUSE subscription or paid MUSE account.
+- Third-party services, API access, licensed content, and provider offline features may still have separate costs or restrictions; do not promise that all music access is free.
 - No mandatory MUSE account.
 - No MUSE subscription requirement.
 - No MUSE backend required for the personal local library in the initial design.
