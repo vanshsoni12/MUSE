@@ -104,3 +104,10 @@ Support simple playlist creation/editing and advanced customization/organization
 **Status:** Resolved — Option C (Both).
 
 Provide simple default search for songs, artists, albums, and playlists, with optional advanced filters, history, suggestions, typo tolerance, and metadata-based filters where available. Source integrations must expose only permitted search and playback/download capabilities. See D-026 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-017 — Music recommendations
+
+**Status:** Resolved — Option C (Both).
+
+Provide basic recommendations and optional personalized/AI-assisted discovery. Prefer local-first processing of library and listening history; external sharing requires clear user choice and disclosure. Inferred labels must be distinguishable from source metadata and recommendations must respect source availability/permissions. See D-027 in [Product Decisions](../PRODUCT_DECISIONS.md).
