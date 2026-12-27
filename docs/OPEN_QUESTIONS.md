@@ -90,3 +90,10 @@ Use synchronized line-by-line lyrics by default when permitted timestamps are av
 **Status:** Resolved — Option C (Both).
 
 Provide a simple default queue and an advanced expanded view with reorder, remove, add, and save-as-playlist actions where supported. The active source's queue capabilities and restrictions determine which controls are available. See D-024 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-015 — Playlist experience
+
+**Status:** Resolved — Option C (Both).
+
+Support simple playlist creation/editing and advanced customization/organization, including covers, descriptions, sorting, folders, and smart playlists. Collaborative playlists remain conditional on a suitable backend/provider, synchronization, privacy, and permissions; they are not assumed to work offline. See D-025 in [Product Decisions](../PRODUCT_DECISIONS.md).
