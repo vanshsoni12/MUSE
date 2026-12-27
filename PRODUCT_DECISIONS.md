@@ -136,3 +136,11 @@ When audio is playing and the user navigates elsewhere in MUSE, show a compact p
 **Decision:** Option C — Hybrid.
 
 The full Now Playing screen combines large artwork, dynamic colors inspired by the artwork, clean playback controls, and expandable Lyrics and Queue sections. Lyrics are shown only when available and permitted; unavailable lyrics must not be fabricated or obtained through restricted means. Queue and playback controls reflect the active source's actual capabilities. The design should preserve readable contrast, accessibility, and reduced-motion preferences.
+
+
+### D-023 — Lyrics experience
+**Decision:** Option C — Both.
+- Synchronized line-by-line lyrics are the default when permitted timestamped lyrics are available.
+- Optional karaoke-style highlighting and auto-scrolling are available when the provider supplies sufficiently granular timing and permits the presentation.
+- Plain lyrics remain plain when timestamps are unavailable.
+- Never fabricate lyrics or bypass source restrictions; availability and synchronization precision depend on the provider.
