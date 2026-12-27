@@ -153,3 +153,10 @@ MUSE will provide baseline privacy settings and optional advanced controls: app 
 **Status:** Resolved — user selected C (Both).
 
 MUSE will support manual local backup/export and restore/import, plus optional scheduled cloud backup/synchronization when a provider/backend is available. Cloud services are not mandatory. Users can choose backup scope, including library metadata, playlists, tags, folders, favorites, settings, history, and optionally eligible local audio files. Backups containing personal data must be protected appropriately. Restore must preview conflicts and avoid silent overwrites or deletion. Third-party storage costs, quotas, and privacy terms may apply. See D-033 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-024 — Offline experience
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will support offline playback of eligible local/imported and completed downloaded audio, plus advanced offline library browsing using cached metadata and permitted artwork, playlists, favorites, folders, tags, history, and local search. Online-only content must be clearly identified as unavailable offline. Queued downloads and cloud sync wait for connectivity and resume according to user settings. Cache cleanup must not silently delete completed audio or imported files. YouTube and other provider restrictions remain in force. See D-034 in [Product Decisions](../PRODUCT_DECISIONS.md).
