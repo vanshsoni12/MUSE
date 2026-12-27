@@ -109,3 +109,8 @@ Automix/beat-matched transitions, provider streaming controls, and audio/video s
 ## Audio customization
 
 The player offers a simple equalizer entry point with presets and supported basic adjustments. An optional advanced sound studio provides multi-band EQ, preamp, custom profiles, and additional effects only when supported by the active device, audio session, and playback engine. Show capability/availability clearly, provide neutral/off and reset controls, and avoid suggesting that effects work across every source. Use safe gain defaults and respect system/vendor audio processing.
+
+
+## Smart listening controls
+
+Expose common conveniences such as sleep timer and supported playback controls in a simple, uncluttered way. Advanced controls may include crossfade, smart shuffle, loudness normalization, and playback speed, but only when the current source/engine supports them. Show unavailable controls honestly rather than presenting nonfunctional toggles. Listening statistics are available as a separate library/insights experience and use local history by default; private sessions are excluded by default.
