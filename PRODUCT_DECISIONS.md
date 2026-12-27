@@ -116,6 +116,11 @@ The Home should include recently played, Continue Listening, personalized recomm
 ### D-019 — App name and branding
 **Status:** Working name. MUSE is the project name for now.
 
+### D-020 — Bottom navigation
+**Decision:** Option C — Home | Search | Library | Downloads.
+
+Settings will be accessed from within the Library experience rather than occupying a bottom-navigation destination. The navigation should keep the primary music destinations immediately reachable while giving downloads a dedicated, visible destination.
+
 ## Change control
 
 When a decision changes, update this document and the related requirement/architecture documents. Preserve the reason for a change when known.
