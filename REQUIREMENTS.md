@@ -157,3 +157,16 @@ When playback is active and the user is browsing other MUSE destinations, show a
 - Swiping up or tapping the mini-player opens the full Now Playing screen.
 - Keep it visually and behaviorally consistent across Home, Search, Library, and Downloads.
 - Do not imply controls or playback capabilities that the active source does not support.
+
+
+## 13. Now Playing screen
+
+Confirmed direction: Hybrid.
+
+- Give album/track artwork a prominent, large presentation.
+- Use artwork-inspired dynamic colors where practical while maintaining readable contrast.
+- Keep playback controls clean, clear, and accessible.
+- Provide expandable Lyrics and Queue sections.
+- Show lyrics only when available through a permitted source/integration; clearly indicate when unavailable and do not fabricate lyrics or bypass restrictions.
+- Show queue and playback controls only to the extent supported by the active source.
+- Respect Android accessibility settings and reduced-motion preferences.
