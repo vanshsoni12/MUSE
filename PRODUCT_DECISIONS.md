@@ -252,3 +252,16 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Allow users to save and switch profiles where supported.
 - Respect device/vendor audio processing, avoid stacking conflicting effects, and explain when a requested effect is unavailable or controlled by the system.
 - Do not process protected streams outside their permitted playback path.
+
+
+### D-036 — Smart listening experience
+**Decision:** Option C — core listening conveniences plus advanced playback intelligence and statistics.
+- Include a sleep timer with practical stop-after options; ensure it behaves safely when playback source capabilities differ.
+- Support gapless playback for compatible local audio/playback paths.
+- Offer crossfade where the active engine/source supports it, with a clear off/default state.
+- Provide smart shuffle and queue-aware playback where the source permits queue control; do not imply control over provider-managed playback when unavailable.
+- Offer loudness normalization where supported, with user control and safe gain behavior.
+- Offer playback-speed controls only for sources and engines that permit speed changes.
+- Provide listening statistics such as listening time, top tracks/artists, and trends using local history by default; private listening sessions are excluded by default.
+- Keep advanced features optional and discoverable, preserve source restrictions, and accurately label unsupported capabilities.
+- Any future personalized/statistical cloud processing requires clear opt-in; do not transmit listening history externally by default.
