@@ -230,3 +230,14 @@ The benchmark includes playback polish (sleep timer, gapless, crossfade, normali
 - Protect backups containing personal data with encryption and secure key handling; never embed credentials or encryption keys in the app or public repository.
 - Restore must preview contents and conflicts, avoid silently overwriting newer data, and never silently delete existing downloads or imported audio. Offer merge/replace choices where safe and explain limitations.
 - Cloud sync is opt-in, transparent, and independently disableable. Explain that third-party storage/provider costs, quotas, and privacy terms may apply.
+
+
+### D-034 — Offline experience
+**Decision:** Option C — basic offline playback plus an advanced offline library experience.
+- Allow playback of local/imported audio and completed downloads that remain available and are permitted for offline use.
+- Provide an offline-first library with cached metadata, artwork where permitted, playlists, favorites, folders, tags, and listening history.
+- Support browsing and filtering the locally available library without a network connection. Offline search should search cached/local data and clearly distinguish unavailable online results.
+- Keep queued downloads and cloud sync in a waiting state while offline; resume only when connectivity and user settings allow.
+- Clearly mark online-only tracks, unavailable content, stale metadata, and items whose provider requires a connection or periodic validation.
+- Do not imply that YouTube or other online-only streams can be played offline unless the provider's official service explicitly permits it.
+- Avoid destructive cache cleanup: cached metadata/artwork may be evicted according to user settings, but never silently delete completed audio downloads or imported music.
