@@ -127,6 +127,14 @@ For supported local or licensed audio:
 
 Streaming integrations must follow their own playback rules. YouTube playback must use the official permitted player experience; MUSE will not hide the player or bypass background restrictions.
 
+Connectivity scope (Option C):
+- Support standard Android audio output/routing and Bluetooth or wired headset media controls where supported.
+- Investigate Android Auto integration for eligible media experiences, subject to current Android for Cars policies, app-category eligibility, and UX requirements.
+- Consider casting, smart speakers, and external receivers only through documented, authorized APIs/protocols and supported devices.
+- Treat remote multi-device control and playback handoff as conditional on a supported receiver/session architecture, not a universal promise.
+- Handle route changes, disconnects, audio focus, and unsupported controls gracefully; preserve provider-specific playback restrictions.
+- Never intercept protected streams, emulate unauthorized receivers, or bypass provider playback rules.
+
 ## 10. Accounts, privacy, and cost
 
 Current direction:
