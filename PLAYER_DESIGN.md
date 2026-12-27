@@ -57,3 +57,14 @@ When playback is active while the user browses other screens, show a compact bar
 **Decision:** Option C — Hybrid.
 
 The full Now Playing screen should combine large album artwork, a dynamic color treatment derived from the artwork where practical, clean and legible playback controls, and expandable Lyrics and Queue sections. Lyrics should appear only when available and permitted; otherwise the section should communicate that they are unavailable rather than fabricate or scrape restricted content. Queue and playback controls must reflect the active source's actual capabilities. Keep accessibility, reduced-motion preferences, and readable contrast in mind.
+
+
+## Lyrics experience
+
+**Decision:** Option C — Both synchronized lyrics and an optional karaoke-style presentation.
+
+- Use synchronized line-by-line lyrics as the default when timestamped lyrics are available from a permitted source.
+- Offer karaoke-style highlighting and automatic scrolling when the provider supplies sufficiently granular timing (such as word-level timing) and permits that display.
+- If only plain, unsynchronized lyrics are available, show them as plain lyrics; do not imply synchronization.
+- Make unavailable lyrics clear rather than fabricating, scraping restricted content, or bypassing provider rules.
+- Synchronization precision and available controls depend on the lyrics provider's data and capabilities.
