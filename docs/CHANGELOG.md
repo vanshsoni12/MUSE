@@ -29,3 +29,5 @@
 - Confirmed queue experience Option C (Both): simple current/upcoming queue by default and expanded queue management (reorder, remove, add, save as playlist) where supported. Updated player design, product decisions, open questions, requirements, and architecture.
 
 - Confirmed playlist experience Option C (Both): simple playlist creation/editing plus advanced covers, descriptions, sorting, folders, and smart playlists. Collaboration is conditional on a suitable backend/provider and privacy/synchronization design. Updated product decisions, open questions, requirements, and architecture.
+
+- Confirmed search experience Option C (Both): simple search for songs/artists/albums/playlists with optional advanced filters, history, suggestions, and typo tolerance where practical. Search results retain source identity and provider capability limits. Updated product decisions, open questions, requirements, and architecture.
