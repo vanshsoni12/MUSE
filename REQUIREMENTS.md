@@ -9,6 +9,7 @@ MUSE should provide a convenient personal music experience on Android, combining
 Primary goals:
 - Broad Android compatibility: support the widest practical range of Android versions and devices, with version-aware fallbacks where feasible. The exact minimum Android version must be established by a compatibility audit before implementation; literal support for every Android release/device is not promised.
 - A Spotify-inspired but distinct music interface, with a premium-feeling Home, Search, Library, playlist, and Now Playing experience.
+- Adaptive theme: follow Android system appearance by default, with manual System, Dark, and Light choices.
 - Free personal use with no mandatory MUSE subscription or paid MUSE account; third-party provider costs and restrictions remain separate.
 - Discover music through supported sources.
 - Import and play local audio files.
