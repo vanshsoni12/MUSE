@@ -55,7 +55,7 @@ The Home should combine:
 
 Recommendations should complement the personal library, not push it out of view.
 
-## 4. Discovery and search
+## 5. Discovery and search
 
 Proposed capabilities:
 - Search YouTube for videos and music metadata through permitted official interfaces.
@@ -67,7 +67,7 @@ Proposed capabilities:
 
 YouTube discovery does not imply permission to download or extract audio.
 
-## 5. Local music library
+## 6. Local music library
 
 Confirmed organization direction: Advanced.
 
@@ -88,7 +88,7 @@ The library should provide:
 
 Mood and genre classifications may be inferred when source metadata is absent; inferred labels should be distinguishable and editable. Smart collections organize tracks but must not silently delete or alter source files.
 
-## 6. Downloads
+## 7. Downloads
 
 MUSE should support offline downloads from sources that explicitly permit downloading and from user-selected local/imported files where copying is permitted.
 
@@ -105,7 +105,7 @@ Expected download-manager capabilities:
 
 MUSE must not provide an unauthorized YouTube audio-download workflow.
 
-## 7. Playback
+## 8. Playback
 
 - One consistent Now Playing experience.
 - Track artwork and metadata where available.
@@ -116,7 +116,7 @@ MUSE must not provide an unauthorized YouTube audio-download workflow.
 - Audio focus and interruption handling for native playback.
 - Playback behavior appropriate to the source's rules.
 
-## 8. Background and device integration
+## 9. Background and device integration
 
 For supported local or licensed audio:
 - Background playback service.
@@ -127,7 +127,7 @@ For supported local or licensed audio:
 
 Streaming integrations must follow their own playback rules. YouTube playback must use the official permitted player experience; MUSE will not hide the player or bypass background restrictions.
 
-## 9. Accounts, privacy, and cost
+## 10. Accounts, privacy, and cost
 
 Current direction:
 - MUSE is intended to be free for personal use, with no mandatory MUSE subscription or paid MUSE account.
@@ -138,7 +138,7 @@ Current direction:
 - Keep personal library data on-device by default.
 - Any external API keys or provider credentials must be handled securely and must never be committed to this public repository.
 
-## 10. Reliability and safety
+## 11. Reliability and safety
 
 - Never silently delete completed downloads, imported music, playlists, or favorites.
 - Ask before removing protected user content.
