@@ -146,3 +146,10 @@ MUSE will provide essential notifications and optional advanced notifications. C
 **Status:** Resolved — user selected C (Both).
 
 MUSE will provide baseline privacy settings and optional advanced controls: app lock, biometric authentication with secure fallback, private listening mode, hidden playlists/collections, and appropriately designed encryption for sensitive local data. Private sessions must not affect normal history or personalization by default. Hidden items are not equivalent to encrypted storage. Use Android Keystore-backed key management where appropriate, minimize data collection, keep personal data local by default, and require clear opt-in before external sharing/processing of listening history. Security claims must reflect realistic device and threat limitations. See D-032 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-023 — Backup and restore
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will support manual local backup/export and restore/import, plus optional scheduled cloud backup/synchronization when a provider/backend is available. Cloud services are not mandatory. Users can choose backup scope, including library metadata, playlists, tags, folders, favorites, settings, history, and optionally eligible local audio files. Backups containing personal data must be protected appropriately. Restore must preview conflicts and avoid silent overwrites or deletion. Third-party storage costs, quotas, and privacy terms may apply. See D-033 in [Product Decisions](../PRODUCT_DECISIONS.md).
