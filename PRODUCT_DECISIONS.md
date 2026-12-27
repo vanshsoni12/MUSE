@@ -176,3 +176,12 @@ The full Now Playing screen combines large artwork, dynamic colors inspired by t
 - Prefer on-device/local-first personalization using the user's library and listening history; do not send listening history to external services without clear user choice and disclosure.
 - Make inferred moods, genres, and recommendations explainable where practical, editable/ignorable, and clearly distinguishable from source-provided metadata.
 - Recommendations must not fabricate catalog availability, playback rights, or download permissions.
+
+
+### D-028 — Equalizer and audio effects
+**Decision:** Option C — Both.
+- Provide simple sound controls and presets for everyday use.
+- Provide an advanced audio section with a multi-band equalizer, preamp, custom profiles, and additional effects such as bass enhancement, reverb, virtualizer, and limiter where supported.
+- Expose only effects supported by the active playback path, Android version, device, and audio engine; do not imply global processing if the app cannot apply it to that source.
+- Avoid clipping and unsafe gain defaults; make processing state and limitations clear.
+- Preserve a neutral/off option and allow users to save and restore their own profiles.
