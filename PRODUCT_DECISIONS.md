@@ -82,8 +82,10 @@ Automatic mood/genre classification must be presented as inferred metadata when 
 
 ## Still undecided
 
-### D-012 — Minimum Android version
-**Status:** Not decided.
+### D-012 — Android compatibility
+**Decision:** MUSE should support the widest practical range of Android versions and devices, rather than choosing a narrow modern-only baseline.
+
+The exact minimum Android version remains a technical validation item. Before implementation, audit the required Android APIs, libraries, media features, and security support; choose the oldest feasible version and provide version-aware fallbacks where possible. Do not promise compatibility with literally every Android release or device.
 
 ### D-013 — Visual direction
 **Status:** Not decided.
