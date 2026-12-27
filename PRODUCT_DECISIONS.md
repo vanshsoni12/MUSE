@@ -159,3 +159,11 @@ The full Now Playing screen combines large artwork, dynamic colors inspired by t
 - Provide advanced organization and customization: custom covers, descriptions, sorting, folders, and smart playlists.
 - Treat collaborative playlists as an optional capability only if a suitable provider/backend, synchronization model, privacy controls, and applicable permissions are established. Do not imply collaboration works offline or without supporting infrastructure.
 - Playlist operations must preserve user control and must not silently delete underlying audio files.
+
+
+### D-026 — Search experience
+**Decision:** Option C — Both.
+- Keep the default search experience simple and fast for songs, artists, albums, and playlists.
+- Provide advanced search tools when needed: filters, search history, suggestions, typo tolerance, and filters by source, genre, duration, and other metadata when available.
+- Search across sources only where their APIs and terms permit; distinguish results by source and availability.
+- Do not imply that a search result is playable or downloadable unless the source actually supports that capability.
