@@ -130,3 +130,9 @@ When a decision changes, update this document and the related requirement/archit
 **Decision:** Option C — expandable mini-player bar.
 
 When audio is playing and the user navigates elsewhere in MUSE, show a compact persistent mini-player above the bottom navigation. It should expose essential at-a-glance track information and basic playback controls where the active source supports them. Swiping up (and an accessible tap interaction) opens the full Now Playing screen. The mini-player must respect source-specific playback capabilities and must not imply unsupported controls.
+
+
+### D-022 — Now Playing screen layout
+**Decision:** Option C — Hybrid.
+
+The full Now Playing screen combines large artwork, dynamic colors inspired by the artwork, clean playback controls, and expandable Lyrics and Queue sections. Lyrics are shown only when available and permitted; unavailable lyrics must not be fabricated or obtained through restricted means. Queue and playback controls reflect the active source's actual capabilities. The design should preserve readable contrast, accessibility, and reduced-motion preferences.
