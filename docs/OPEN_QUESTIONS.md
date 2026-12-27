@@ -180,3 +180,9 @@ MUSE will include sleep timer and gapless playback for compatible paths, plus su
 **Status:** Resolved — user selected C (Both).
 
 MUSE will support basic Android audio routing and Bluetooth/wired headset media controls, and investigate advanced integrations such as Android Auto, casting, supported smart speakers, and external receivers where official APIs, app eligibility, provider permissions, and device capabilities allow. Remote multi-device control/handoff remains conditional on a real supported receiver/session architecture. All integrations must respect source restrictions and clearly expose capability limits. See D-037 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+## OQ-028 — Music discovery experience
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will provide simple search and discovery by default, plus advanced multi-source exploration across YouTube discovery, the local library, and other authorized providers where their official interfaces and terms allow. Filters, new-release discovery, related music, and metadata-rich exploration are conditional on reliable data and provider capabilities. Every result must retain source identity and actual playback/download availability. YouTube discovery does not grant audio extraction or download rights. See D-038 in [Product Decisions](../PRODUCT_DECISIONS.md).
