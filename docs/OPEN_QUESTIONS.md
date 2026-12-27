@@ -132,3 +132,10 @@ The benchmark is recorded in [Spotify Feature Benchmark](../SPOTIFY_FEATURE_BENC
 **Status:** Resolved — user selected C (Both).
 
 MUSE will provide a lightweight waveform/spectrum-bar visualizer by default and an optional advanced visualizer studio with customizable animated styles where supported. Rendering must be optional, battery-conscious, and respect reduced-motion preferences. Audio-data access is source/engine/device-dependent; no protected-stream inspection or unsupported provider behavior. See D-030 in [Product Decisions](../PRODUCT_DECISIONS.md).
+
+
+## OQ-021 — Notifications
+
+**Status:** Resolved — user selected C (Both).
+
+MUSE will provide essential notifications and optional advanced notifications. Categories should be individually configurable, with quiet hours/scheduling where practical and a global disable option. Notifications must be useful, non-spammy, privacy-conscious, and respect Android notification permissions and source capabilities. See D-031 in [Product Decisions](../PRODUCT_DECISIONS.md).
