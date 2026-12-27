@@ -365,3 +365,15 @@ Confirmed direction: Both (Option C).
 - Keep statistics local by default and exclude private listening sessions from normal statistics by default.
 - Require clear opt-in before sharing listening history or using external services for statistical/personalization processing.
 - Preserve safe gain behavior and user control over optional playback processing.
+
+
+## Personalization and AI-assisted discovery
+
+Confirmed direction: Both (Option C).
+
+- Provide basic recommendations by default using favorites, recent/frequent listening, playback history, and available track/artist metadata.
+- Offer optional advanced AI-assisted features such as mood-aware discovery, smart/generated mixes, taste analysis, artist exploration, and natural-language music discovery where technically feasible.
+- Make advanced AI personalization independently optional and disableable; core library and playback must remain useful without it.
+- Prefer on-device/local-first processing. Do not transmit listening history or personal library information to external AI/cloud services without clear, informed user opt-in and disclosure of what is sent and why.
+- Distinguish inferred moods, taste signals, and generated recommendations from verified provider metadata; allow users to correct or ignore inferred signals where practical.
+- Recommendations must preserve source identity and must not imply that a track is playable, available in a catalog, or downloadable unless the source permits it.
