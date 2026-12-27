@@ -68,3 +68,13 @@ The full Now Playing screen should combine large album artwork, a dynamic color 
 - If only plain, unsynchronized lyrics are available, show them as plain lyrics; do not imply synchronization.
 - Make unavailable lyrics clear rather than fabricating, scraping restricted content, or bypassing provider rules.
 - Synchronization precision and available controls depend on the lyrics provider's data and capabilities.
+
+
+## Queue experience
+
+**Decision:** Option C — Both simple and advanced queue experiences.
+
+- Keep the default queue view straightforward, showing the current track and upcoming tracks.
+- Provide an expanded/advanced queue for supported actions: reorder upcoming tracks, remove tracks, add tracks, and save the current queue as a playlist.
+- Reflect the active source's actual queue-management capabilities; do not expose actions the source does not support.
+- Preserve clear feedback when a source restricts queue editing or playlist saving.
