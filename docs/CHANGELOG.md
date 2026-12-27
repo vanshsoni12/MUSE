@@ -21,3 +21,5 @@
 - Confirmed bottom navigation Option C: Home, Search, Library, Downloads; Settings will be accessed from within Library. Updated product decisions, open questions, requirements, and architecture.
 
 - Confirmed mini-player Option C: a compact expandable bar above bottom navigation while playback is active; swipe up or tap to open full Now Playing. Updated player design, product decisions, open questions, requirements, and architecture.
+
+- Confirmed Now Playing layout Option C (Hybrid): large artwork, artwork-inspired dynamic colors, clean controls, and expandable Lyrics and Queue sections, with source-permission and accessibility constraints. Updated player design, product decisions, open questions, requirements, and architecture.
