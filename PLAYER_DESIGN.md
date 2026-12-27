@@ -50,3 +50,10 @@ For native audio, evaluate AndroidX Media3, a media session, audio focus, notifi
 **Decision:** Expandable mini-player bar (Option C).
 
 When playback is active while the user browses other screens, show a compact bar above bottom navigation. It should display essential track information and source-supported basic controls. Swiping up or tapping the bar opens the full Now Playing screen. Keep the mini-player consistent across the app, while ensuring its controls and status reflect the active source's actual capabilities.
+
+
+## Now Playing screen layout
+
+**Decision:** Option C — Hybrid.
+
+The full Now Playing screen should combine large album artwork, a dynamic color treatment derived from the artwork where practical, clean and legible playback controls, and expandable Lyrics and Queue sections. Lyrics should appear only when available and permitted; otherwise the section should communicate that they are unavailable rather than fabricate or scrape restricted content. Queue and playback controls must reflect the active source's actual capabilities. Keep accessibility, reduced-motion preferences, and readable contrast in mind.
