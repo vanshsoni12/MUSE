@@ -87,8 +87,10 @@ Automatic mood/genre classification must be presented as inferred metadata when 
 
 The exact minimum Android version remains a technical validation item. Before implementation, audit the required Android APIs, libraries, media features, and security support; choose the oldest feasible version and provide version-aware fallbacks where possible. Do not promise compatibility with literally every Android release or device.
 
-### D-013 — Visual direction and free personal-use model
+### D-013 — Visual direction, theme, and free personal-use model
 **Decision:** Spotify-inspired visual and interaction direction, with MUSE intended to be free for the user's personal use.
+
+**Theme:** Adaptive. Follow the Android system light/dark theme by default, with a manual setting to choose System, Dark, or Light.
 
 The design may take inspiration from familiar music-app patterns such as a dark premium interface, personalized Home, prominent search, rich playlists and artwork, library navigation, and a polished Now Playing screen. MUSE must retain its own identity and must not copy Spotify branding, assets, or proprietary UI artwork.
 
