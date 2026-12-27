@@ -33,3 +33,5 @@
 - Confirmed search experience Option C (Both): simple search for songs/artists/albums/playlists with optional advanced filters, history, suggestions, and typo tolerance where practical. Search results retain source identity and provider capability limits. Updated product decisions, open questions, requirements, and architecture.
 
 - Confirmed music recommendations Option C (Both): basic activity/similarity recommendations plus optional AI-assisted personalization and discovery. Local-first processing is preferred; external sharing of listening history requires clear user choice and disclosure. Updated product decisions, open questions, requirements, and architecture.
+
+- Confirmed equalizer/audio effects Option C (Both): simple presets and controls plus an advanced, capability-aware audio section with multi-band EQ, preamp, custom profiles, and supported effects. Documented source/device/Android limitations and safe gain behavior. Updated product decisions, open questions, requirements, and architecture.
